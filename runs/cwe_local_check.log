@@ -1,0 +1,50 @@
+/Users/george/Documents/binary-decision-model/.venv/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Fetching 16 files:   0%|          | 0/16 [00:00<?, ?it/s]Fetching 16 files: 100%|██████████| 16/16 [00:00<00:00, 1745.58it/s]
+Unsloth: Loading /var/folders/_g/95d_3phd6b5c1gwlp5j1d2dc0000gn/T/tmplm545k4x via mlx-vlm (VLM)...
+Unsloth: Loading a text model through mlx-vlm; keeping the model on the mlx-vlm path and returning its tokenizer.
+Unsloth: LoRA applied — 10,223,616 trainable params (1.18% of 863,209,536 total)
+Unsloth: 3 of 16 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] train: {'total': 16, 'skipped': 0, 'reason': None, 'truncated': 3}
+Unsloth: 3 of 16 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] val: {'total': 16, 'skipped': 0, 'reason': None, 'truncated': 3}
+Unsloth: 2 of 16 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] test: {'total': 16, 'skipped': 0, 'reason': None, 'truncated': 2}
+Unsloth: 4 of 16 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] paper_test_all: {'total': 16, 'skipped': 0, 'reason': None, 'truncated': 4}
+Unsloth: 3 of 16 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] paper_test_arm: {'total': 16, 'skipped': 0, 'reason': None, 'truncated': 3}
+Unsloth: 3 of 16 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] paper_test_mips: {'total': 16, 'skipped': 0, 'reason': None, 'truncated': 3}
+Unsloth: 3 of 16 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] paper_test_x64: {'total': 16, 'skipped': 0, 'reason': None, 'truncated': 3}
+Unsloth: 5 of 16 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] paper_test_x86: {'total': 16, 'skipped': 0, 'reason': None, 'truncated': 5}
+[before]
+[unsloth_zoo.mlx.inference|WARNING]mlx_vlm.models.gemma4.language.Gemma4TextModel._make_masks differs from the version the MLX fusions were written against; the native method stays in use
+  [before] test             full acc=0.062 wF1=0.007 mF1=0.010 | unambiguous acc=0.091 wF1=0.015  (12s)
+  [before] paper_test_all   full acc=0.000 wF1=0.000 mF1=0.000 | unambiguous acc=0.000 wF1=0.000  (12s)
+  [before] paper_test_arm   full acc=0.000 wF1=0.000 mF1=0.000 | unambiguous acc=0.000 wF1=0.000  (11s)
+  [before] paper_test_mips  full acc=0.125 wF1=0.028 mF1=0.019 | unambiguous acc=0.143 wF1=0.036  (11s)
+  [before] paper_test_x64   full acc=0.062 wF1=0.007 mF1=0.009 | unambiguous acc=0.083 wF1=0.013  (11s)
+  [before] paper_test_x86   full acc=0.125 wF1=0.028 mF1=0.016 | unambiguous acc=0.167 wF1=0.048  (12s)
+/Users/george/Documents/binary-decision-model/.venv/lib/python3.12/site-packages/unsloth/models/decision_mlx.py:1127: UserWarning: Unsloth: DecisionTrainer on MLX ignores train_sampling_strategy.
+  warnings.warn(
+Unsloth: Rebound gated_delta_update in mlx_vlm.models.qwen3_5.language, mlx_vlm.models.qwen3_5.speculative_verifier.
+Unsloth: Patched mlx-vlm GatedDeltaNet with memory-efficient custom VJP.
+Unsloth: Rebound gated_delta_update in mlx_vlm.models.glm5_next.language, mlx_vlm.models.kimi_k3.language.
+Unsloth: Patched shared mlx-vlm GatedDeltaNet with custom VJP.
+Unsloth: Patched GatedDeltaNet with memory-efficient custom VJP.
+Unsloth: Rebound gated_delta_update in mlx_lm.models.qwen3_5, mlx_lm.models.qwen3_next.
+Unsloth: Fixed Qwen3.5 attention for training (cache=None).
+Unsloth: Disabled fused MRoPE kernel on 6 modules for training (no VJP).
+[train] done in 0.5 min
+[calibrate] {'accuracy': 0.0625, 'ece': 0.05172919528558851, 'loss': 3.4413145631551743, 'record_accuracy': 0.0625, 'fitted_types': [0]}
+[after]
+  [after] test             full acc=0.062 wF1=0.010 mF1=0.014 | unambiguous acc=0.091 wF1=0.020  (16s)
+  [after] paper_test_all   full acc=0.000 wF1=0.000 mF1=0.000 | unambiguous acc=0.000 wF1=0.000  (15s)
+  [after] paper_test_arm   full acc=0.000 wF1=0.000 mF1=0.000 | unambiguous acc=0.000 wF1=0.000  (20s)
+  [after] paper_test_mips  full acc=0.125 wF1=0.028 mF1=0.019 | unambiguous acc=0.143 wF1=0.036  (21s)
+  [after] paper_test_x64   full acc=0.062 wF1=0.008 mF1=0.010 | unambiguous acc=0.083 wF1=0.013  (44s)
+  [after] paper_test_x86   full acc=0.125 wF1=0.031 mF1=0.018 | unambiguous acc=0.167 wF1=0.051  (53s)
+[done] 8.5 min total -> runs/cwe_local_check

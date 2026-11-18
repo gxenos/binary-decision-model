@@ -1,0 +1,18 @@
+{
+  "model": "unsloth/Qwen3.5-0.8B",
+  "data": "/data_cwe",
+  "out": "/runs/cwe_full",
+  "epochs": 2,
+  "max_steps": -1,
+  "lr": 0.0002,
+  "batch": 8,
+  "grad_accum": 1,
+  "rank": 16,
+  "max_seq_length": 3072,
+  "limit": null,
+  "no_group_by_length": false,
+  "skip_before": false,
+  "train_only": false,
+  "no_merged": false,
+  "task": "cwe"
+}

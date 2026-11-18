@@ -1,0 +1,22 @@
+Fetching 16 files:   0%|          | 0/16 [00:00<?, ?it/s]Fetching 16 files:   6%|▋         | 1/16 [00:00<00:11,  1.32it/s]Fetching 16 files:  44%|████▍     | 7/16 [00:00<00:00,  9.82it/s]Fetching 16 files:  62%|██████▎   | 10/16 [00:01<00:00,  9.11it/s]Fetching 16 files:  81%|████████▏ | 13/16 [00:01<00:00, 11.68it/s]Fetching 16 files:  94%|█████████▍| 15/16 [00:03<00:00,  2.91it/s]Fetching 16 files:  94%|█████████▍| 15/16 [00:20<00:00,  2.91it/s]Fetching 16 files: 100%|██████████| 16/16 [03:08<00:00, 28.75s/it]Fetching 16 files: 100%|██████████| 16/16 [03:08<00:00, 11.80s/it]
+[unsloth_zoo.mlx.inference|WARNING]mlx_vlm.models.gemma4.language.Gemma4TextModel._make_masks differs from the version the MLX fusions were written against; the native method stays in use
+Unsloth: Loading /var/folders/_g/95d_3phd6b5c1gwlp5j1d2dc0000gn/T/tmp7pnzkjb4 via mlx-vlm (VLM)...
+Unsloth: Loading a text model through mlx-vlm; keeping the model on the mlx-vlm path and returning its tokenizer.
+Unsloth: LoRA applied — 10,223,616 trainable params (1.18% of 863,209,536 total)
+[load] 198s
+Unsloth: 7 of 400 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+Unsloth: 3 of 200 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] train {'total': 400, 'skipped': 0, 'reason': None, 'truncated': 7}  eval {'total': 200, 'skipped': 0, 'reason': None, 'truncated': 3}
+[build] tokens per item: median 557, max 2048, mean 688
+[before] {'accuracy': 0.67, 'ece': 0.1584343484044075, 'loss': 0.6856657469272613, 'record_accuracy': 0.67}  (64s for 200 items)
+Unsloth: Rebound gated_delta_update in mlx_vlm.models.qwen3_5.language, mlx_vlm.models.qwen3_5.speculative_verifier.
+Unsloth: Patched mlx-vlm GatedDeltaNet with memory-efficient custom VJP.
+Unsloth: Rebound gated_delta_update in mlx_vlm.models.glm5_next.language, mlx_vlm.models.kimi_k3.language.
+Unsloth: Patched shared mlx-vlm GatedDeltaNet with custom VJP.
+Unsloth: Patched GatedDeltaNet with memory-efficient custom VJP.
+Unsloth: Rebound gated_delta_update in mlx_lm.models.qwen3_5, mlx_lm.models.qwen3_next.
+Unsloth: Fixed Qwen3.5 attention for training (cache=None).
+Unsloth: Disabled fused MRoPE kernel on 6 modules for training (no VJP).
+[train] 20 steps in 186s = 9.3s/step (0.9 rows/s)
+[after] {'accuracy': 0.67, 'ece': 0.054826169013977105, 'loss': 0.6377362541854381, 'record_accuracy': 0.67}
+[estimate] full run: 36095 rows x 2 epochs = 9023 steps ~ 23.3 h; 1 epoch ~ 11.7 h; evaluating 4,512 test rows ~ 24 min

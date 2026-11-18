@@ -1,0 +1,285 @@
+✓ Initialized. View run at 
+https://modal.com/apps/gxenos/main/ap-z3kXVAtdL0liETwdlPnU8T
+✓ Created objects.
+├── 🔨 Created mount 
+│   /Users/george/Documents/binary-decision-model/scripts/modal_app.py
+├── 🔨 Created mount 
+│   /Users/george/Documents/binary-decision-model/scripts/experiment.py
+├── 🔨 Created mount 
+│   /Users/george/Documents/binary-decision-model/data/processed
+└── 🔨 Created function run_experiment.
+GPU: L40S
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 13.0.2
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+name, memory.total [MiB]
+NVIDIA L40S, 46068 MiB
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+W1118 09:36:38.593000 2 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1118 09:36:38.651000 2 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Unsloth: xformers is installed but cannot load with torch 2.14.1+cu130, so PyTorch attention is used instead.
+To install a matching xformers, run `unsloth install-kernels xformers`, or `pip uninstall xformers` to hide this. UNSLOTH_ENABLE_LOGGING=1 shows the full error.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.11.6: Fast Qwen3_5 patching. Transformers: 5.17.0.
+   \\   /|    NVIDIA L40S. Num GPUs = 1. Max memory: 44.442 GB. Platform: Linux.
+O^O/ \_/ \    Torch: 2.14.1+cu130. CUDA: 8.9. CUDA Toolkit: 13.0. Triton: 3.8.0
+\        /    Bfloat16 = TRUE. FA [Xformers = None. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: QLoRA and full finetuning all not selected. Switching to 16bit LoRA.
+
+[1ALoading weights:   0%|          | 0/473 [00:00<?, ?it/s]
+[1ALoading weights:   0%|          | 1/473 [00:00<01:22,  5.71it/s]
+[1ALoading weights:   8%|▊         | 40/473 [00:00<00:02, 177.51it/s]
+[1ALoading weights:  21%|██        | 99/473 [00:00<00:01, 323.24it/s]
+[1ALoading weights:  33%|███▎      | 157/473 [00:00<00:00, 412.39it/s]
+[1ALoading weights:  47%|████▋     | 224/473 [00:00<00:00, 488.13it/s]
+[1ALoading weights:  66%|██████▌   | 311/473 [00:00<00:00, 608.78it/s]
+[1ALoading weights:  99%|█████████▊| 466/473 [00:00<00:00, 875.61it/s]
+[1ALoading weights: 100%|██████████| 473/473 [00:00<00:00, 586.93it/s]
+Unsloth: compiling each transformer block as one region (Qwen3_5DecoderLayer).
+
+[1AFetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 955.56it/s]
+Unsloth: 7 of 400 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] train: {'total': 400, 'skipped': 0, 'reason': None, 'truncated': 7}
+Unsloth: 6 of 400 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] val: {'total': 400, 'skipped': 0, 'reason': None, 'truncated': 6}
+Unsloth: 6 of 400 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] test: {'total': 400, 'skipped': 0, 'reason': None, 'truncated': 6}
+Unsloth: 3 of 200 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] paper_test_all: {'total': 200, 'skipped': 0, 'reason': None, 'truncated': 3}
+Unsloth: 3 of 200 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] paper_test_arm: {'total': 200, 'skipped': 0, 'reason': None, 'truncated': 3}
+Unsloth: 2 of 200 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] paper_test_mips: {'total': 200, 'skipped': 0, 'reason': None, 'truncated': 2}
+Unsloth: 3 of 200 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] paper_test_x64: {'total': 200, 'skipped': 0, 'reason': None, 'truncated': 3}
+Unsloth: 8 of 200 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] paper_test_x86: {'total': 200, 'skipped': 0, 'reason': None, 'truncated': 8}
+[before]
+  [before] test             full acc=0.603 f1=0.000 auc=0.44818497351183484 | unambiguous acc=0.604 f1=0.000  (62s)
+  [before] paper_test_all   full acc=0.370 f1=0.000 auc=0.5214500214500214 | unambiguous acc=0.372 f1=0.000  (18s)
+  [before] paper_test_arm   full acc=0.380 f1=0.000 auc=0.45978353140916806 | unambiguous acc=0.391 f1=0.000  (18s)
+  [before] paper_test_mips  full acc=0.345 f1=0.000 auc=0.3423498174576834 | unambiguous acc=0.344 f1=0.000  (18s)
+  [before] paper_test_x64   full acc=0.345 f1=0.000 auc=0.48213297931187077 | unambiguous acc=0.356 f1=0.000  (18s)
+  [before] paper_test_x86   full acc=0.340 f1=0.000 auc=0.5232286096256684 | unambiguous acc=0.341 f1=0.000  (18s)
+[accelerate.utils.other|WARNING][RANK 0] Detected kernel version 4.19.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+==((====))==  Unsloth - 2x faster free finetuning | Num GPUs used = 1
+   \\   /|    Num examples = 800 | Num Epochs = 1 | Total steps = 30
+O^O/ \_/ \    Batch size per device = 8 | Gradient accumulation steps = 1
+\        /    Data Parallel GPUs = 1 | Total batch size (8 x 1 x 1) = 8
+ "-____-"     Trainable parameters = 38,147,588 of 891,133,508 (4.28% trained)
+
+Unsloth: Will smartly offload gradients to save VRAM!
+[1A  0%|          | 0/30 [00:00<?, ?it/s]
+Unsloth: Double buffering enabled (parallel H2D + compute) for backward pass.
+[1A  3%|▎         | 1/30 [01:28<42:38, 88.21s/it]
+[1A  7%|▋         | 2/30 [01:28<17:04, 36.60s/it]
+[1A 10%|█         | 3/30 [01:28<09:00, 20.00s/it]
+[1A 13%|█▎        | 4/30 [01:29<05:18, 12.23s/it]
+[1A 17%|█▋        | 5/30 [01:30<03:22,  8.09s/it]
+[1A 20%|██        | 6/30 [01:30<02:10,  5.42s/it]
+[1A 23%|██▎       | 7/30 [01:30<01:25,  3.73s/it]
+[1A 27%|██▋       | 8/30 [01:31<01:02,  2.83s/it]
+[1A 30%|███       | 9/30 [01:31<00:44,  2.10s/it]
+[1A 33%|███▎      | 10/30 [01:32<00:30,  1.53s/it]
+[1A                                               
+{'loss': '0.6388', 'grad_norm': '1.922', 'learning_rate': '0.00018', 'epoch': '0.1'}
+[1A
+[1A 33%|███▎      | 10/30 [01:32<00:30,  1.53s/it]
+[1A 37%|███▋      | 11/30 [01:32<00:21,  1.14s/it]
+[1A 40%|████      | 12/30 [01:32<00:15,  1.15it/s]
+[1A 43%|████▎     | 13/30 [01:32<00:11,  1.47it/s]
+[1A 47%|████▋     | 14/30 [01:33<00:08,  1.83it/s]
+[1A 50%|█████     | 15/30 [01:33<00:07,  2.14it/s]
+[1A 53%|█████▎    | 16/30 [01:33<00:06,  2.07it/s]
+[1A 57%|█████▋    | 17/30 [01:34<00:05,  2.35it/s]
+[1A 60%|██████    | 18/30 [01:34<00:04,  2.72it/s]
+[1A 63%|██████▎   | 19/30 [01:34<00:04,  2.58it/s]
+[1A 67%|██████▋   | 20/30 [01:35<00:03,  2.81it/s]                                               
+{'loss': '0.5652', 'grad_norm': '1.253', 'learning_rate': '0.0001156', 'epoch': '0.2'}
+[1A
+[1A 67%|██████▋   | 20/30 [01:35<00:03,  2.81it/s]
+[1A 70%|███████   | 21/30 [01:35<00:02,  3.14it/s]
+[1A 73%|███████▎  | 22/30 [01:35<00:02,  3.38it/s]
+[1A 77%|███████▋  | 23/30 [01:36<00:02,  2.64it/s]
+[1A 80%|████████  | 24/30 [01:36<00:02,  2.66it/s]
+[1A 83%|████████▎ | 25/30 [01:36<00:01,  2.98it/s]
+[1A 87%|████████▋ | 26/30 [01:37<00:01,  2.77it/s]
+[1A 90%|█████████ | 27/30 [01:38<00:01,  1.86it/s]
+[1A 93%|█████████▎| 28/30 [01:38<00:01,  1.93it/s]
+[1A 97%|█████████▋| 29/30 [01:39<00:00,  1.69it/s]
+[1A100%|██████████| 30/30 [01:39<00:00,  2.01it/s]
+[1A                                               
+{'loss': '0.5548', 'grad_norm': '0.4024', 'learning_rate': '1.231e-06', 'epoch': '0.3'}
+[1A
+[1A100%|██████████| 30/30 [01:39<00:00,  2.01it/s]
+
+[1A  0%|          | 0/50 [00:00<?, ?it/s][A
+
+[1A
+[1A  4%|▍         | 2/50 [00:00<00:04, 10.27it/s][A
+
+[1A
+[1A  8%|▊         | 4/50 [00:00<00:06,  7.29it/s][A
+
+[1A
+[1A 10%|█         | 5/50 [00:00<00:05,  7.71it/s][A
+
+[1A 14%|█▍        | 7/50 [00:00<00:04,  9.04it/s][A
+
+[1A 16%|█▌        | 8/50 [00:00<00:05,  8.14it/s][A
+
+[1A
+[1A 18%|█▊        | 9/50 [00:01<00:05,  7.01it/s][A
+
+[1A
+[1A 20%|██        | 10/50 [00:01<00:05,  6.89it/s][A
+
+[1A 22%|██▏       | 11/50 [00:01<00:05,  6.77it/s][A
+
+[1A
+[1A 26%|██▌       | 13/50 [00:01<00:05,  6.84it/s][A
+
+[1A
+[1A 28%|██▊       | 14/50 [00:01<00:05,  6.30it/s][A
+
+[1A 32%|███▏      | 16/50 [00:02<00:04,  7.28it/s][A
+
+[1A
+[1A 34%|███▍      | 17/50 [00:02<00:05,  6.45it/s][A
+
+[1A 36%|███▌      | 18/50 [00:02<00:05,  6.17it/s][A
+
+[1A
+[1A 38%|███▊      | 19/50 [00:02<00:04,  6.26it/s][A
+
+[1A 40%|████      | 20/50 [00:02<00:04,  6.90it/s][A
+
+[1A
+[1A 42%|████▏     | 21/50 [00:02<00:04,  6.66it/s][A
+
+[1A
+[1A 44%|████▍     | 22/50 [00:03<00:04,  6.40it/s][A
+
+[1A
+[1A 46%|████▌     | 23/50 [00:03<00:04,  5.68it/s][A
+
+[1A
+[1A 48%|████▊     | 24/50 [00:03<00:04,  5.62it/s][A
+
+[1A
+[1A 50%|█████     | 25/50 [00:03<00:04,  5.81it/s][A
+
+[1A
+[1A 52%|█████▏    | 26/50 [00:03<00:04,  5.60it/s][A
+
+[1A
+[1A 54%|█████▍    | 27/50 [00:04<00:04,  5.41it/s][A
+
+[1A
+[1A 56%|█████▌    | 28/50 [00:04<00:03,  5.65it/s][A
+
+[1A
+[1A 58%|█████▊    | 29/50 [00:04<00:03,  6.19it/s][A
+
+[1A 60%|██████    | 30/50 [00:04<00:03,  5.76it/s][A
+
+[1A
+[1A 62%|██████▏   | 31/50 [00:04<00:03,  5.43it/s][A
+
+[1A
+[1A 64%|██████▍   | 32/50 [00:05<00:03,  5.23it/s][A
+
+[1A 66%|██████▌   | 33/50 [00:05<00:03,  5.26it/s][A
+
+[1A
+[1A 68%|██████▊   | 34/50 [00:05<00:02,  5.46it/s][A
+
+[1A
+[1A 72%|███████▏  | 36/50 [00:05<00:02,  6.61it/s][A
+
+[1A
+[1A 74%|███████▍  | 37/50 [00:05<00:01,  6.52it/s][A
+
+[1A
+[1A 76%|███████▌  | 38/50 [00:05<00:01,  6.16it/s][A
+
+[1A
+[1A 78%|███████▊  | 39/50 [00:06<00:01,  5.60it/s][A
+
+[1A
+[1A 80%|████████  | 40/50 [00:06<00:01,  5.52it/s][A
+
+[1A
+[1A 82%|████████▏ | 41/50 [00:06<00:01,  5.99it/s][A
+
+[1A
+[1A 84%|████████▍ | 42/50 [00:06<00:01,  5.68it/s][A
+
+[1A
+[1A 86%|████████▌ | 43/50 [00:06<00:01,  5.69it/s][A
+
+[1A 88%|████████▊ | 44/50 [00:07<00:01,  5.22it/s][A
+
+[1A
+[1A 90%|█████████ | 45/50 [00:07<00:01,  4.95it/s][A
+
+[1A 92%|█████████▏| 46/50 [00:07<00:00,  4.69it/s][A
+
+[1A
+[1A 94%|█████████▍| 47/50 [00:07<00:00,  4.78it/s][A
+
+[1A
+[1A 96%|█████████▌| 48/50 [00:07<00:00,  5.52it/s][A
+
+[1A
+[1A 98%|█████████▊| 49/50 [00:08<00:00,  6.05it/s][A
+
+[1A
+[1A100%|██████████| 50/50 [00:08<00:00,  5.94it/s][A
+[1A                                               
+                                               
+[1A
+{'eval_loss': '0.5874', 'eval_runtime': '8.364', 'eval_samples_per_second': '47.83', 'eval_steps_per_second': '5.978', 'epoch': '0.3'}
+[1A[A
+[1A100%|██████████| 30/30 [01:48<00:00,  2.01it/s]
+
+[1A
+[1A100%|██████████| 50/50 [00:08<00:00,  5.94it/s][A
+
+[1A
+[1A                                               [A
+[1A                                               
+{'train_runtime': '108.1', 'train_samples_per_second': '2.22', 'train_steps_per_second': '0.278', 'train_loss': '0.5863', 'epoch': '0.3'}
+[1A
+[1A100%|██████████| 30/30 [01:48<00:00,  2.01it/s]
+[1A100%|██████████| 30/30 [01:48<00:00,  3.60s/it]
+[train] done in 1.8 min
+[calibrate] {'accuracy': 0.72, 'ece': 0.047699522674083714, 'loss': 0.5862044487148523, 'record_accuracy': 0.72, 'fitted_types': [2]}
+[after]
+  [after] test             full acc=0.603 f1=0.000 auc=0.5576084970902163 | unambiguous acc=0.604 f1=0.000  (39s)
+  [after] paper_test_all   full acc=0.370 f1=0.000 auc=0.6675246675246675 | unambiguous acc=0.372 f1=0.000  (19s)
+  [after] paper_test_arm   full acc=0.380 f1=0.000 auc=0.6311014431239389 | unambiguous acc=0.391 f1=0.000  (19s)
+  [after] paper_test_mips  full acc=0.345 f1=0.000 auc=0.656433233764797 | unambiguous acc=0.344 f1=0.000  (19s)
+  [after] paper_test_x64   full acc=0.345 f1=0.000 auc=0.6452041154995022 | unambiguous acc=0.356 f1=0.000  (19s)
+  [after] paper_test_x86   full acc=0.340 f1=0.000 auc=0.7113970588235294 | unambiguous acc=0.341 f1=0.000  (20s)
+Unsloth: Restored added_tokens_decoder metadata in /runs/gpu_check3/adapters/.unsloth-save-5ttrszhn/tokenizer_config.json.
+Unsloth: Restored added_tokens_decoder metadata in /runs/gpu_check3/adapters/tokenizer_config.json.
+[done] 8.2 min total -> /runs/gpu_check3
+{'train_seconds': 110.0980110168457, 'total_seconds': 493.0139744281769}
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/gxenos/main/ap-z3kXVAtdL0liETwdlPnU8T

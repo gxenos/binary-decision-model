@@ -1,0 +1,15 @@
+{
+  "model": "unsloth/Qwen3.5-0.8B",
+  "data": "/data",
+  "out": "/runs/gpu_check",
+  "epochs": 2,
+  "max_steps": 30,
+  "lr": 0.0002,
+  "batch": 8,
+  "grad_accum": 1,
+  "rank": 16,
+  "max_seq_length": 2048,
+  "limit": 400,
+  "skip_before": false,
+  "no_merged": true
+}

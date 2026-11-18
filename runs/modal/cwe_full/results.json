@@ -1,0 +1,4800 @@
+{
+  "config": {
+    "model": "unsloth/Qwen3.5-0.8B",
+    "data": "/data_cwe",
+    "out": "/runs/cwe_full",
+    "epochs": 2,
+    "max_steps": -1,
+    "lr": 0.0002,
+    "batch": 8,
+    "grad_accum": 1,
+    "rank": 16,
+    "max_seq_length": 3072,
+    "limit": null,
+    "no_group_by_length": false,
+    "skip_before": false,
+    "train_only": false,
+    "no_merged": false,
+    "task": "cwe"
+  },
+  "before": {
+    "test": {
+      "full": {
+        "n": 1502,
+        "classes": 37,
+        "accuracy": 0.010652463382157125,
+        "top3_accuracy": 0.06524633821571238,
+        "macro_f1": 0.003219029305985828,
+        "weighted_f1": 0.005382809745109288,
+        "macro_precision": 0.0034966583948527856,
+        "macro_recall": 0.02684684684684685,
+        "ece": 0.015615978695073232,
+        "log_loss": 3.685009309577712,
+        "per_class": {
+          "CWE-121": {
+            "n": 89,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-122": {
+            "n": 99,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-123": {
+            "n": 28,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-124": {
+            "n": 82,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-126": {
+            "n": 92,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-127": {
+            "n": 88,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-134": {
+            "n": 16,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-401": {
+            "n": 82,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-404": {
+            "n": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-415": {
+            "n": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-416": {
+            "n": 21,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-426": {
+            "n": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-427": {
+            "n": 82,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-457": {
+            "n": 32,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-459": {
+            "n": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-464": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-467": {
+            "n": 8,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-475": {
+            "n": 10,
+            "precision": 0.006569343065693431,
+            "recall": 0.9,
+            "f1": 0.013043478260869565
+          },
+          "CWE-476": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-506": {
+            "n": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-510": {
+            "n": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-590": {
+            "n": 85,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-605": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-606": {
+            "n": 75,
+            "precision": 0.12280701754385964,
+            "recall": 0.09333333333333334,
+            "f1": 0.10606060606060606
+          },
+          "CWE-617": {
+            "n": 35,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-665": {
+            "n": 44,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-666": {
+            "n": 22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-675": {
+            "n": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-680": {
+            "n": 78,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-681": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-690": {
+            "n": 79,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-758": {
+            "n": 42,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-761": {
+            "n": 87,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-773": {
+            "n": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-775": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-78": {
+            "n": 77,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-789": {
+            "n": 78,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "unambiguous": {
+        "n": 1259,
+        "classes": 37,
+        "accuracy": 0.011914217633042097,
+        "top3_accuracy": 0.06830818109610802,
+        "macro_f1": 0.0037524548770223507,
+        "weighted_f1": 0.006442197492929798,
+        "macro_precision": 0.004129783093197728,
+        "macro_recall": 0.029983108108108107,
+        "ece": 0.014352819698173152,
+        "log_loss": 3.6841300954257523,
+        "per_class": {
+          "CWE-121": {
+            "n": 66,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-122": {
+            "n": 85,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-123": {
+            "n": 17,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-124": {
+            "n": 53,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-126": {
+            "n": 78,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-127": {
+            "n": 64,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-134": {
+            "n": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-401": {
+            "n": 69,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-404": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-415": {
+            "n": 8,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-416": {
+            "n": 18,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-426": {
+            "n": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-427": {
+            "n": 79,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-457": {
+            "n": 23,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-459": {
+            "n": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-464": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-467": {
+            "n": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-475": {
+            "n": 8,
+            "precision": 0.006968641114982578,
+            "recall": 1.0,
+            "f1": 0.01384083044982699
+          },
+          "CWE-476": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-506": {
+            "n": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-510": {
+            "n": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-590": {
+            "n": 84,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-605": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-606": {
+            "n": 64,
+            "precision": 0.14583333333333334,
+            "recall": 0.109375,
+            "f1": 0.125
+          },
+          "CWE-617": {
+            "n": 33,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-665": {
+            "n": 38,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-666": {
+            "n": 22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-675": {
+            "n": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-680": {
+            "n": 57,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-681": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-690": {
+            "n": 62,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-758": {
+            "n": 40,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-761": {
+            "n": 82,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-773": {
+            "n": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-775": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-78": {
+            "n": 69,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-789": {
+            "n": 65,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "unsloth_evaluate": {
+        "accuracy": 0.012649800266311585,
+        "ece": 0.01361874713204037,
+        "loss": 3.6850541639581977,
+        "record_accuracy": 0.012649800266311585
+      }
+    },
+    "paper_test_all": {
+      "full": {
+        "n": 500,
+        "classes": 29,
+        "accuracy": 0.012,
+        "top3_accuracy": 0.076,
+        "macro_f1": 0.0008822880670538931,
+        "weighted_f1": 0.0003582089552238806,
+        "macro_precision": 0.00044782803403493063,
+        "macro_recall": 0.029556650246305417,
+        "ece": 0.014278000000000002,
+        "log_loss": 3.681963174227595,
+        "per_class": {
+          "CWE-121": {
+            "n": 26,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-122": {
+            "n": 23,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-123": {
+            "n": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-124": {
+            "n": 34,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-126": {
+            "n": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-127": {
+            "n": 30,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-134": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-401": {
+            "n": 35,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-415": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-416": {
+            "n": 8,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-426": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-427": {
+            "n": 21,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-457": {
+            "n": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-467": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-475": {
+            "n": 7,
+            "precision": 0.012987012987012988,
+            "recall": 0.8571428571428571,
+            "f1": 0.0255863539445629
+          },
+          "CWE-506": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-510": {
+            "n": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-590": {
+            "n": 32,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-606": {
+            "n": 22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-617": {
+            "n": 8,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-665": {
+            "n": 18,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-666": {
+            "n": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-680": {
+            "n": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-690": {
+            "n": 33,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-758": {
+            "n": 19,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-761": {
+            "n": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-773": {
+            "n": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-78": {
+            "n": 34,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-789": {
+            "n": 24,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "unambiguous": {
+        "n": 414,
+        "classes": 29,
+        "accuracy": 0.012077294685990338,
+        "top3_accuracy": 0.0821256038647343,
+        "macro_f1": 0.0008979885057471263,
+        "weighted_f1": 0.00037741545893719806,
+        "macro_precision": 0.0004561211457763182,
+        "macro_recall": 0.028735632183908046,
+        "ece": 0.014195652173913045,
+        "log_loss": 3.6812445039032116,
+        "per_class": {
+          "CWE-121": {
+            "n": 22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-122": {
+            "n": 18,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-123": {
+            "n": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-124": {
+            "n": 19,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-126": {
+            "n": 24,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-127": {
+            "n": 23,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-134": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-401": {
+            "n": 30,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-415": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-416": {
+            "n": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-426": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-427": {
+            "n": 21,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-457": {
+            "n": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-467": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-475": {
+            "n": 6,
+            "precision": 0.013227513227513227,
+            "recall": 0.8333333333333334,
+            "f1": 0.026041666666666664
+          },
+          "CWE-506": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-510": {
+            "n": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-590": {
+            "n": 32,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-606": {
+            "n": 19,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-617": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-665": {
+            "n": 14,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-666": {
+            "n": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-680": {
+            "n": 19,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-690": {
+            "n": 23,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-758": {
+            "n": 16,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-761": {
+            "n": 24,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-773": {
+            "n": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-78": {
+            "n": 28,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-789": {
+            "n": 22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "unsloth_evaluate": {
+        "accuracy": 0.012,
+        "ece": 0.014281222946941851,
+        "loss": 3.6819110045433043,
+        "record_accuracy": 0.012
+      }
+    },
+    "paper_test_arm": {
+      "full": {
+        "n": 500,
+        "classes": 29,
+        "accuracy": 0.004,
+        "top3_accuracy": 0.054,
+        "macro_f1": 0.0003127687856751896,
+        "weighted_f1": 7.256235827664399e-05,
+        "macro_precision": 0.00015781582892764143,
+        "macro_recall": 0.017241379310344827,
+        "ece": 0.0223066,
+        "log_loss": 3.684978442136585,
+        "per_class": {
+          "CWE-121": {
+            "n": 30,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-122": {
+            "n": 30,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-123": {
+            "n": 14,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-124": {
+            "n": 29,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-126": {
+            "n": 26,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-127": {
+            "n": 40,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-134": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-401": {
+            "n": 35,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-415": {
+            "n": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-416": {
+            "n": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-426": {
+            "n": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-427": {
+            "n": 16,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-457": {
+            "n": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-467": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-475": {
+            "n": 4,
+            "precision": 0.004576659038901602,
+            "recall": 0.5,
+            "f1": 0.009070294784580499
+          },
+          "CWE-506": {
+            "n": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-510": {
+            "n": 9,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-590": {
+            "n": 27,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-606": {
+            "n": 26,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-617": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-665": {
+            "n": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-666": {
+            "n": 9,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-680": {
+            "n": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-690": {
+            "n": 32,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-758": {
+            "n": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-761": {
+            "n": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-773": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-78": {
+            "n": 31,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-789": {
+            "n": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "unambiguous": {
+        "n": 414,
+        "classes": 29,
+        "accuracy": 0.0024154589371980675,
+        "top3_accuracy": 0.06038647342995169,
+        "macro_f1": 0.00019318072056408774,
+        "weighted_f1": 4.059594852433728e-05,
+        "macro_precision": 9.74089226573154e-05,
+        "macro_recall": 0.011494252873563218,
+        "ece": 0.023892995169082127,
+        "log_loss": 3.6823344158256153,
+        "per_class": {
+          "CWE-121": {
+            "n": 24,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-122": {
+            "n": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-123": {
+            "n": 9,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-124": {
+            "n": 14,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-126": {
+            "n": 22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-127": {
+            "n": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-134": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-401": {
+            "n": 31,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-415": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-416": {
+            "n": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-426": {
+            "n": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-427": {
+            "n": 16,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-457": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-467": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-475": {
+            "n": 3,
+            "precision": 0.002824858757062147,
+            "recall": 0.3333333333333333,
+            "f1": 0.005602240896358544
+          },
+          "CWE-506": {
+            "n": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-510": {
+            "n": 9,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-590": {
+            "n": 27,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-606": {
+            "n": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-617": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-665": {
+            "n": 9,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-666": {
+            "n": 9,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-680": {
+            "n": 22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-690": {
+            "n": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-758": {
+            "n": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-761": {
+            "n": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-773": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-78": {
+            "n": 30,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-789": {
+            "n": 23,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "unsloth_evaluate": {
+        "accuracy": 0.004,
+        "ece": 0.022309963066130877,
+        "loss": 3.685048373699188,
+        "record_accuracy": 0.004
+      }
+    },
+    "paper_test_mips": {
+      "full": {
+        "n": 500,
+        "classes": 29,
+        "accuracy": 0.01,
+        "top3_accuracy": 0.072,
+        "macro_f1": 0.0007305669199298654,
+        "weighted_f1": 0.00021186440677966098,
+        "macro_precision": 0.00036919441778040314,
+        "macro_recall": 0.034482758620689655,
+        "ece": 0.01629,
+        "log_loss": 3.6846085151032146,
+        "per_class": {
+          "CWE-121": {
+            "n": 33,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-122": {
+            "n": 32,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-123": {
+            "n": 17,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-124": {
+            "n": 29,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-126": {
+            "n": 31,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-127": {
+            "n": 31,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-134": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-401": {
+            "n": 26,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-415": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-416": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-426": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-427": {
+            "n": 28,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-457": {
+            "n": 9,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-467": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-475": {
+            "n": 5,
+            "precision": 0.010706638115631691,
+            "recall": 1.0,
+            "f1": 0.021186440677966097
+          },
+          "CWE-506": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-510": {
+            "n": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-590": {
+            "n": 18,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-606": {
+            "n": 24,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-617": {
+            "n": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-665": {
+            "n": 16,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-666": {
+            "n": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-680": {
+            "n": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-690": {
+            "n": 36,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-758": {
+            "n": 22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-761": {
+            "n": 22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-773": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-78": {
+            "n": 26,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-789": {
+            "n": 30,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "unambiguous": {
+        "n": 462,
+        "classes": 28,
+        "accuracy": 0.010822510822510822,
+        "top3_accuracy": 0.07792207792207792,
+        "macro_f1": 0.0008210180623973727,
+        "weighted_f1": 0.0002487933522416281,
+        "macro_precision": 0.0004152823920265781,
+        "macro_recall": 0.03571428571428571,
+        "ece": 0.015464502164502165,
+        "log_loss": 3.6841291001635854,
+        "per_class": {
+          "CWE-121": {
+            "n": 30,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-122": {
+            "n": 32,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-123": {
+            "n": 14,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-124": {
+            "n": 23,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-126": {
+            "n": 29,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-127": {
+            "n": 23,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-134": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-401": {
+            "n": 23,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-416": {
+            "n": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-426": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-427": {
+            "n": 27,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-457": {
+            "n": 9,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-467": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-475": {
+            "n": 5,
+            "precision": 0.011627906976744186,
+            "recall": 1.0,
+            "f1": 0.022988505747126436
+          },
+          "CWE-506": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-510": {
+            "n": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-590": {
+            "n": 18,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-606": {
+            "n": 24,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-617": {
+            "n": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-665": {
+            "n": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-666": {
+            "n": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-680": {
+            "n": 23,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-690": {
+            "n": 29,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-758": {
+            "n": 22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-761": {
+            "n": 22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-773": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-78": {
+            "n": 26,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-789": {
+            "n": 30,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "unsloth_evaluate": {
+        "accuracy": 0.01,
+        "ece": 0.016288507077842948,
+        "loss": 3.684594392299652,
+        "record_accuracy": 0.01
+      }
+    },
+    "paper_test_x64": {
+      "full": {
+        "n": 500,
+        "classes": 28,
+        "accuracy": 0.002,
+        "top3_accuracy": 0.074,
+        "macro_f1": 0.00015101177891875563,
+        "weighted_f1": 8.456659619450317e-06,
+        "macro_precision": 7.566585956416465e-05,
+        "macro_recall": 0.03571428571428571,
+        "ece": 0.0242526,
+        "log_loss": 3.6818275142704078,
+        "per_class": {
+          "CWE-121": {
+            "n": 35,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-122": {
+            "n": 23,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-123": {
+            "n": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-124": {
+            "n": 26,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-126": {
+            "n": 31,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-127": {
+            "n": 29,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-134": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-401": {
+            "n": 30,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-415": {
+            "n": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-416": {
+            "n": 8,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-426": {
+            "n": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-427": {
+            "n": 34,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-457": {
+            "n": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-467": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-475": {
+            "n": 1,
+            "precision": 0.00211864406779661,
+            "recall": 1.0,
+            "f1": 0.004228329809725158
+          },
+          "CWE-510": {
+            "n": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-590": {
+            "n": 29,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-606": {
+            "n": 39,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-617": {
+            "n": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-665": {
+            "n": 9,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-666": {
+            "n": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-680": {
+            "n": 24,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-690": {
+            "n": 24,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-758": {
+            "n": 17,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-761": {
+            "n": 35,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-773": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-78": {
+            "n": 29,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-789": {
+            "n": 24,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "unambiguous": {
+        "n": 410,
+        "classes": 28,
+        "accuracy": 0.0024390243902439024,
+        "top3_accuracy": 0.08536585365853659,
+        "macro_f1": 0.00018552875695732835,
+        "weighted_f1": 1.2670256572695595e-05,
+        "macro_precision": 9.300595238095238e-05,
+        "macro_recall": 0.03571428571428571,
+        "ece": 0.023804878048780488,
+        "log_loss": 3.68147139721995,
+        "per_class": {
+          "CWE-121": {
+            "n": 31,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-122": {
+            "n": 18,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-123": {
+            "n": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-124": {
+            "n": 19,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-126": {
+            "n": 29,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-127": {
+            "n": 19,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-134": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-401": {
+            "n": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-415": {
+            "n": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-416": {
+            "n": 8,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-426": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-427": {
+            "n": 33,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-457": {
+            "n": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-467": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-475": {
+            "n": 1,
+            "precision": 0.0026041666666666665,
+            "recall": 1.0,
+            "f1": 0.005194805194805194
+          },
+          "CWE-510": {
+            "n": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-590": {
+            "n": 27,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-606": {
+            "n": 30,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-617": {
+            "n": 8,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-665": {
+            "n": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-666": {
+            "n": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-680": {
+            "n": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-690": {
+            "n": 14,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-758": {
+            "n": 17,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-761": {
+            "n": 34,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-773": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-78": {
+            "n": 23,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-789": {
+            "n": 17,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "unsloth_evaluate": {
+        "accuracy": 0.002,
+        "ece": 0.024256250482052565,
+        "loss": 3.6818668704032897,
+        "record_accuracy": 0.002
+      }
+    },
+    "paper_test_x86": {
+      "full": {
+        "n": 500,
+        "classes": 29,
+        "accuracy": 0.006,
+        "top3_accuracy": 0.068,
+        "macro_f1": 0.0004383401519579193,
+        "weighted_f1": 7.627118644067796e-05,
+        "macro_precision": 0.00022057201676347327,
+        "macro_recall": 0.034482758620689655,
+        "ece": 0.020277000000000003,
+        "log_loss": 3.682670506763348,
+        "per_class": {
+          "CWE-121": {
+            "n": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-122": {
+            "n": 22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-123": {
+            "n": 9,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-124": {
+            "n": 32,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-126": {
+            "n": 29,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-127": {
+            "n": 31,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-134": {
+            "n": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-401": {
+            "n": 30,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-415": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-416": {
+            "n": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-426": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-427": {
+            "n": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-457": {
+            "n": 17,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-467": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-475": {
+            "n": 3,
+            "precision": 0.006396588486140725,
+            "recall": 1.0,
+            "f1": 0.01271186440677966
+          },
+          "CWE-506": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-510": {
+            "n": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-590": {
+            "n": 35,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-606": {
+            "n": 21,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-617": {
+            "n": 9,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-665": {
+            "n": 14,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-666": {
+            "n": 9,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-680": {
+            "n": 31,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-690": {
+            "n": 28,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-758": {
+            "n": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-761": {
+            "n": 27,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-773": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-78": {
+            "n": 27,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-789": {
+            "n": 23,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "unambiguous": {
+        "n": 407,
+        "classes": 29,
+        "accuracy": 0.007371007371007371,
+        "top3_accuracy": 0.07371007371007371,
+        "macro_f1": 0.0005401998739533628,
+        "weighted_f1": 0.00011547270032909721,
+        "macro_precision": 0.0002722323049001815,
+        "macro_recall": 0.034482758620689655,
+        "ece": 0.018903194103194104,
+        "log_loss": 3.6816173575264135,
+        "per_class": {
+          "CWE-121": {
+            "n": 17,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-122": {
+            "n": 18,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-123": {
+            "n": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-124": {
+            "n": 18,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-126": {
+            "n": 26,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-127": {
+            "n": 22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-134": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-401": {
+            "n": 27,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-415": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-416": {
+            "n": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-426": {
+            "n": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-427": {
+            "n": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-457": {
+            "n": 13,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-467": {
+            "n": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-475": {
+            "n": 3,
+            "precision": 0.007894736842105263,
+            "recall": 1.0,
+            "f1": 0.01566579634464752
+          },
+          "CWE-506": {
+            "n": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-510": {
+            "n": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-590": {
+            "n": 34,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-606": {
+            "n": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-617": {
+            "n": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-665": {
+            "n": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-666": {
+            "n": 9,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-680": {
+            "n": 23,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-690": {
+            "n": 22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-758": {
+            "n": 16,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-761": {
+            "n": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-773": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-78": {
+            "n": 22,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-789": {
+            "n": 19,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "unsloth_evaluate": {
+        "accuracy": 0.006,
+        "ece": 0.020276179648935792,
+        "loss": 3.682618310451508,
+        "record_accuracy": 0.006
+      }
+    }
+  },
+  "train_seconds": 2660.043803691864,
+  "train_output": "TrainOutput(global_step=3002, training_loss=0.737761553203182, metrics={'train_runtime': 2657.1557, 'train_samples_per_second': 9.038, 'train_steps_per_second': 1.13, 'total_flos': 0.0, 'train_loss': 0.737761553203182, 'epoch': 1.0})",
+  "calibration_val": {
+    "accuracy": 0.9460719041278296,
+    "ece": 0.015020239674120412,
+    "loss": 0.14635301846330243,
+    "record_accuracy": 0.9460719041278296,
+    "fitted_types": [
+      0
+    ]
+  },
+  "after": {
+    "test": {
+      "full": {
+        "n": 1502,
+        "classes": 37,
+        "accuracy": 0.940745672436751,
+        "top3_accuracy": 0.9900133155792277,
+        "macro_f1": 0.9000905600493223,
+        "weighted_f1": 0.9408164449052587,
+        "macro_precision": 0.9056730692904512,
+        "macro_recall": 0.8983792891171503,
+        "ece": 0.013195872170439398,
+        "log_loss": 0.17671824907647588,
+        "per_class": {
+          "CWE-121": {
+            "n": 89,
+            "precision": 0.945054945054945,
+            "recall": 0.9662921348314607,
+            "f1": 0.9555555555555557
+          },
+          "CWE-122": {
+            "n": 99,
+            "precision": 0.9607843137254902,
+            "recall": 0.98989898989899,
+            "f1": 0.9751243781094527
+          },
+          "CWE-123": {
+            "n": 28,
+            "precision": 1.0,
+            "recall": 0.9642857142857143,
+            "f1": 0.9818181818181818
+          },
+          "CWE-124": {
+            "n": 82,
+            "precision": 0.8641975308641975,
+            "recall": 0.8536585365853658,
+            "f1": 0.8588957055214724
+          },
+          "CWE-126": {
+            "n": 92,
+            "precision": 0.9680851063829787,
+            "recall": 0.9891304347826086,
+            "f1": 0.9784946236559139
+          },
+          "CWE-127": {
+            "n": 88,
+            "precision": 0.896551724137931,
+            "recall": 0.8863636363636364,
+            "f1": 0.8914285714285715
+          },
+          "CWE-134": {
+            "n": 16,
+            "precision": 0.7058823529411765,
+            "recall": 0.75,
+            "f1": 0.7272727272727272
+          },
+          "CWE-401": {
+            "n": 82,
+            "precision": 0.9879518072289156,
+            "recall": 1.0,
+            "f1": 0.993939393939394
+          },
+          "CWE-404": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-415": {
+            "n": 12,
+            "precision": 0.9166666666666666,
+            "recall": 0.9166666666666666,
+            "f1": 0.9166666666666666
+          },
+          "CWE-416": {
+            "n": 21,
+            "precision": 0.9444444444444444,
+            "recall": 0.8095238095238095,
+            "f1": 0.8717948717948718
+          },
+          "CWE-426": {
+            "n": 15,
+            "precision": 0.9230769230769231,
+            "recall": 0.8,
+            "f1": 0.8571428571428571
+          },
+          "CWE-427": {
+            "n": 82,
+            "precision": 0.9878048780487805,
+            "recall": 0.9878048780487805,
+            "f1": 0.9878048780487805
+          },
+          "CWE-457": {
+            "n": 32,
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1": 0.9333333333333333
+          },
+          "CWE-459": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-464": {
+            "n": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-467": {
+            "n": 8,
+            "precision": 0.45454545454545453,
+            "recall": 0.625,
+            "f1": 0.5263157894736842
+          },
+          "CWE-475": {
+            "n": 10,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.888888888888889
+          },
+          "CWE-476": {
+            "n": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-506": {
+            "n": 13,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-510": {
+            "n": 12,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-590": {
+            "n": 85,
+            "precision": 0.9879518072289156,
+            "recall": 0.9647058823529412,
+            "f1": 0.9761904761904762
+          },
+          "CWE-605": {
+            "n": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-606": {
+            "n": 75,
+            "precision": 0.9722222222222222,
+            "recall": 0.9333333333333333,
+            "f1": 0.9523809523809524
+          },
+          "CWE-617": {
+            "n": 35,
+            "precision": 1.0,
+            "recall": 0.7714285714285715,
+            "f1": 0.870967741935484
+          },
+          "CWE-665": {
+            "n": 44,
+            "precision": 0.9767441860465116,
+            "recall": 0.9545454545454546,
+            "f1": 0.9655172413793104
+          },
+          "CWE-666": {
+            "n": 22,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-675": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-680": {
+            "n": 78,
+            "precision": 0.9166666666666666,
+            "recall": 0.9871794871794872,
+            "f1": 0.9506172839506173
+          },
+          "CWE-681": {
+            "n": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-690": {
+            "n": 79,
+            "precision": 0.8780487804878049,
+            "recall": 0.9113924050632911,
+            "f1": 0.8944099378881988
+          },
+          "CWE-758": {
+            "n": 42,
+            "precision": 0.8695652173913043,
+            "recall": 0.9523809523809523,
+            "f1": 0.909090909090909
+          },
+          "CWE-761": {
+            "n": 87,
+            "precision": 1.0,
+            "recall": 0.9885057471264368,
+            "f1": 0.9942196531791908
+          },
+          "CWE-773": {
+            "n": 3,
+            "precision": 0.5,
+            "recall": 0.6666666666666666,
+            "f1": 0.5714285714285715
+          },
+          "CWE-775": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-78": {
+            "n": 77,
+            "precision": 0.8536585365853658,
+            "recall": 0.9090909090909091,
+            "f1": 0.880503144654088
+          },
+          "CWE-789": {
+            "n": 78,
+            "precision": 1.0,
+            "recall": 0.9871794871794872,
+            "f1": 0.9935483870967742
+          }
+        }
+      },
+      "unambiguous": {
+        "n": 1259,
+        "classes": 37,
+        "accuracy": 0.9674344718030182,
+        "top3_accuracy": 0.9960285941223193,
+        "macro_f1": 0.9283959907822368,
+        "weighted_f1": 0.9670717930620238,
+        "macro_precision": 0.9287970942196903,
+        "macro_recall": 0.931571207696622,
+        "ece": 0.010746386020651248,
+        "log_loss": 0.10675885243107365,
+        "per_class": {
+          "CWE-121": {
+            "n": 66,
+            "precision": 0.9846153846153847,
+            "recall": 0.9696969696969697,
+            "f1": 0.9770992366412214
+          },
+          "CWE-122": {
+            "n": 85,
+            "precision": 0.9545454545454546,
+            "recall": 0.9882352941176471,
+            "f1": 0.9710982658959537
+          },
+          "CWE-123": {
+            "n": 17,
+            "precision": 1.0,
+            "recall": 0.9411764705882353,
+            "f1": 0.9696969696969697
+          },
+          "CWE-124": {
+            "n": 53,
+            "precision": 0.9622641509433962,
+            "recall": 0.9622641509433962,
+            "f1": 0.9622641509433962
+          },
+          "CWE-126": {
+            "n": 78,
+            "precision": 0.975,
+            "recall": 1.0,
+            "f1": 0.9873417721518987
+          },
+          "CWE-127": {
+            "n": 64,
+            "precision": 0.953125,
+            "recall": 0.953125,
+            "f1": 0.953125
+          },
+          "CWE-134": {
+            "n": 15,
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8000000000000002
+          },
+          "CWE-401": {
+            "n": 69,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-404": {
+            "n": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-415": {
+            "n": 8,
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1": 0.9411764705882353
+          },
+          "CWE-416": {
+            "n": 18,
+            "precision": 0.9375,
+            "recall": 0.8333333333333334,
+            "f1": 0.8823529411764706
+          },
+          "CWE-426": {
+            "n": 12,
+            "precision": 0.9166666666666666,
+            "recall": 0.9166666666666666,
+            "f1": 0.9166666666666666
+          },
+          "CWE-427": {
+            "n": 79,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-457": {
+            "n": 23,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-459": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-464": {
+            "n": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-467": {
+            "n": 5,
+            "precision": 0.625,
+            "recall": 1.0,
+            "f1": 0.7692307692307693
+          },
+          "CWE-475": {
+            "n": 8,
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1": 0.9333333333333333
+          },
+          "CWE-476": {
+            "n": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-506": {
+            "n": 13,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-510": {
+            "n": 12,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-590": {
+            "n": 84,
+            "precision": 0.9879518072289156,
+            "recall": 0.9761904761904762,
+            "f1": 0.9820359281437125
+          },
+          "CWE-605": {
+            "n": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-606": {
+            "n": 64,
+            "precision": 0.96875,
+            "recall": 0.96875,
+            "f1": 0.96875
+          },
+          "CWE-617": {
+            "n": 33,
+            "precision": 1.0,
+            "recall": 0.8181818181818182,
+            "f1": 0.9
+          },
+          "CWE-665": {
+            "n": 38,
+            "precision": 1.0,
+            "recall": 0.9736842105263158,
+            "f1": 0.9866666666666666
+          },
+          "CWE-666": {
+            "n": 22,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-675": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-680": {
+            "n": 57,
+            "precision": 0.9193548387096774,
+            "recall": 1.0,
+            "f1": 0.9579831932773109
+          },
+          "CWE-681": {
+            "n": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-690": {
+            "n": 62,
+            "precision": 0.9516129032258065,
+            "recall": 0.9516129032258065,
+            "f1": 0.9516129032258065
+          },
+          "CWE-758": {
+            "n": 40,
+            "precision": 0.975,
+            "recall": 0.975,
+            "f1": 0.975
+          },
+          "CWE-761": {
+            "n": 82,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-773": {
+            "n": 3,
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1": 0.6666666666666666
+          },
+          "CWE-775": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-78": {
+            "n": 69,
+            "precision": 0.8985507246376812,
+            "recall": 0.8985507246376812,
+            "f1": 0.8985507246376812
+          },
+          "CWE-789": {
+            "n": 65,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "unsloth_evaluate": {
+        "accuracy": 0.9400798934753661,
+        "ece": 0.013970714374960098,
+        "loss": 0.16438667069613708,
+        "record_accuracy": 0.9400798934753661
+      }
+    },
+    "paper_test_all": {
+      "full": {
+        "n": 500,
+        "classes": 29,
+        "accuracy": 0.91,
+        "top3_accuracy": 0.988,
+        "macro_f1": 0.8666533823155547,
+        "weighted_f1": 0.9070495824403393,
+        "macro_precision": 0.9146469986704495,
+        "macro_recall": 0.8764846511174276,
+        "ece": 0.03580139999999997,
+        "log_loss": 0.24047707531142423,
+        "per_class": {
+          "CWE-121": {
+            "n": 26,
+            "precision": 0.8620689655172413,
+            "recall": 0.9615384615384616,
+            "f1": 0.9090909090909091
+          },
+          "CWE-122": {
+            "n": 23,
+            "precision": 0.9545454545454546,
+            "recall": 0.9130434782608695,
+            "f1": 0.9333333333333332
+          },
+          "CWE-123": {
+            "n": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-124": {
+            "n": 34,
+            "precision": 0.84375,
+            "recall": 0.7941176470588235,
+            "f1": 0.8181818181818182
+          },
+          "CWE-126": {
+            "n": 25,
+            "precision": 0.9615384615384616,
+            "recall": 1.0,
+            "f1": 0.9803921568627451
+          },
+          "CWE-127": {
+            "n": 30,
+            "precision": 0.8333333333333334,
+            "recall": 0.8333333333333334,
+            "f1": 0.8333333333333334
+          },
+          "CWE-134": {
+            "n": 2,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666
+          },
+          "CWE-401": {
+            "n": 35,
+            "precision": 0.9722222222222222,
+            "recall": 1.0,
+            "f1": 0.9859154929577464
+          },
+          "CWE-415": {
+            "n": 2,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          "CWE-416": {
+            "n": 8,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-426": {
+            "n": 4,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4
+          },
+          "CWE-427": {
+            "n": 21,
+            "precision": 0.9545454545454546,
+            "recall": 1.0,
+            "f1": 0.9767441860465117
+          },
+          "CWE-457": {
+            "n": 12,
+            "precision": 1.0,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091
+          },
+          "CWE-467": {
+            "n": 2,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5
+          },
+          "CWE-475": {
+            "n": 7,
+            "precision": 1.0,
+            "recall": 0.7142857142857143,
+            "f1": 0.8333333333333333
+          },
+          "CWE-506": {
+            "n": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-510": {
+            "n": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-590": {
+            "n": 32,
+            "precision": 0.9411764705882353,
+            "recall": 1.0,
+            "f1": 0.9696969696969697
+          },
+          "CWE-606": {
+            "n": 22,
+            "precision": 0.95,
+            "recall": 0.8636363636363636,
+            "f1": 0.9047619047619048
+          },
+          "CWE-617": {
+            "n": 8,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4
+          },
+          "CWE-665": {
+            "n": 18,
+            "precision": 1.0,
+            "recall": 0.8888888888888888,
+            "f1": 0.9411764705882353
+          },
+          "CWE-666": {
+            "n": 13,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-680": {
+            "n": 25,
+            "precision": 0.8064516129032258,
+            "recall": 1.0,
+            "f1": 0.8928571428571428
+          },
+          "CWE-690": {
+            "n": 33,
+            "precision": 0.90625,
+            "recall": 0.8787878787878788,
+            "f1": 0.8923076923076922
+          },
+          "CWE-758": {
+            "n": 19,
+            "precision": 0.8947368421052632,
+            "recall": 0.8947368421052632,
+            "f1": 0.8947368421052632
+          },
+          "CWE-761": {
+            "n": 25,
+            "precision": 1.0,
+            "recall": 0.96,
+            "f1": 0.9795918367346939
+          },
+          "CWE-773": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-78": {
+            "n": 34,
+            "precision": 0.8108108108108109,
+            "recall": 0.8823529411764706,
+            "f1": 0.8450704225352113
+          },
+          "CWE-789": {
+            "n": 24,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "unambiguous": {
+        "n": 414,
+        "classes": 29,
+        "accuracy": 0.966183574879227,
+        "top3_accuracy": 0.9927536231884058,
+        "macro_f1": 0.9463558371093598,
+        "weighted_f1": 0.9656473662341784,
+        "macro_precision": 0.9530802515693623,
+        "macro_recall": 0.9558018026188546,
+        "ece": 0.017312801932367092,
+        "log_loss": 0.11269446964999937,
+        "per_class": {
+          "CWE-121": {
+            "n": 22,
+            "precision": 1.0,
+            "recall": 0.9545454545454546,
+            "f1": 0.9767441860465117
+          },
+          "CWE-122": {
+            "n": 18,
+            "precision": 0.9473684210526315,
+            "recall": 1.0,
+            "f1": 0.972972972972973
+          },
+          "CWE-123": {
+            "n": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-124": {
+            "n": 19,
+            "precision": 0.9047619047619048,
+            "recall": 1.0,
+            "f1": 0.9500000000000001
+          },
+          "CWE-126": {
+            "n": 24,
+            "precision": 0.96,
+            "recall": 1.0,
+            "f1": 0.9795918367346939
+          },
+          "CWE-127": {
+            "n": 23,
+            "precision": 1.0,
+            "recall": 0.8695652173913043,
+            "f1": 0.9302325581395349
+          },
+          "CWE-134": {
+            "n": 2,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8
+          },
+          "CWE-401": {
+            "n": 30,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-415": {
+            "n": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-416": {
+            "n": 7,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-426": {
+            "n": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-427": {
+            "n": 21,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-457": {
+            "n": 10,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.888888888888889
+          },
+          "CWE-467": {
+            "n": 1,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666
+          },
+          "CWE-475": {
+            "n": 6,
+            "precision": 1.0,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091
+          },
+          "CWE-506": {
+            "n": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-510": {
+            "n": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-590": {
+            "n": 32,
+            "precision": 0.9696969696969697,
+            "recall": 1.0,
+            "f1": 0.9846153846153847
+          },
+          "CWE-606": {
+            "n": 19,
+            "precision": 1.0,
+            "recall": 0.8947368421052632,
+            "f1": 0.9444444444444444
+          },
+          "CWE-617": {
+            "n": 4,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          "CWE-665": {
+            "n": 14,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-666": {
+            "n": 13,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-680": {
+            "n": 19,
+            "precision": 0.9047619047619048,
+            "recall": 1.0,
+            "f1": 0.9500000000000001
+          },
+          "CWE-690": {
+            "n": 23,
+            "precision": 0.92,
+            "recall": 1.0,
+            "f1": 0.9583333333333334
+          },
+          "CWE-758": {
+            "n": 16,
+            "precision": 0.9375,
+            "recall": 0.9375,
+            "f1": 0.9375
+          },
+          "CWE-761": {
+            "n": 24,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-773": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-78": {
+            "n": 28,
+            "precision": 0.9285714285714286,
+            "recall": 0.9285714285714286,
+            "f1": 0.9285714285714286
+          },
+          "CWE-789": {
+            "n": 22,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "unsloth_evaluate": {
+        "accuracy": 0.908,
+        "ece": 0.040312444478273354,
+        "loss": 0.24779800702448118,
+        "record_accuracy": 0.908
+      }
+    },
+    "paper_test_arm": {
+      "full": {
+        "n": 500,
+        "classes": 29,
+        "accuracy": 0.92,
+        "top3_accuracy": 0.992,
+        "macro_f1": 0.9036398173354482,
+        "weighted_f1": 0.921252785811981,
+        "macro_precision": 0.92298203849928,
+        "macro_recall": 0.9218031271114678,
+        "ece": 0.023894799999999997,
+        "log_loss": 0.18807507355380376,
+        "per_class": {
+          "CWE-121": {
+            "n": 30,
+            "precision": 0.90625,
+            "recall": 0.9666666666666667,
+            "f1": 0.9354838709677419
+          },
+          "CWE-122": {
+            "n": 30,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-123": {
+            "n": 14,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-124": {
+            "n": 29,
+            "precision": 0.6428571428571429,
+            "recall": 0.9310344827586207,
+            "f1": 0.7605633802816901
+          },
+          "CWE-126": {
+            "n": 26,
+            "precision": 0.9285714285714286,
+            "recall": 1.0,
+            "f1": 0.962962962962963
+          },
+          "CWE-127": {
+            "n": 40,
+            "precision": 0.9259259259259259,
+            "recall": 0.625,
+            "f1": 0.7462686567164178
+          },
+          "CWE-134": {
+            "n": 2,
+            "precision": 0.4,
+            "recall": 1.0,
+            "f1": 0.5714285714285715
+          },
+          "CWE-401": {
+            "n": 35,
+            "precision": 0.9459459459459459,
+            "recall": 1.0,
+            "f1": 0.9722222222222222
+          },
+          "CWE-415": {
+            "n": 5,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.888888888888889
+          },
+          "CWE-416": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-426": {
+            "n": 10,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          "CWE-427": {
+            "n": 16,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-457": {
+            "n": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-467": {
+            "n": 2,
+            "precision": 0.2857142857142857,
+            "recall": 1.0,
+            "f1": 0.4444444444444445
+          },
+          "CWE-475": {
+            "n": 4,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "CWE-506": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-510": {
+            "n": 9,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-590": {
+            "n": 27,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-606": {
+            "n": 26,
+            "precision": 0.9259259259259259,
+            "recall": 0.9615384615384616,
+            "f1": 0.9433962264150944
+          },
+          "CWE-617": {
+            "n": 4,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "CWE-665": {
+            "n": 15,
+            "precision": 1.0,
+            "recall": 0.7333333333333333,
+            "f1": 0.846153846153846
+          },
+          "CWE-666": {
+            "n": 9,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-680": {
+            "n": 25,
+            "precision": 0.9615384615384616,
+            "recall": 1.0,
+            "f1": 0.9803921568627451
+          },
+          "CWE-690": {
+            "n": 32,
+            "precision": 1.0,
+            "recall": 0.84375,
+            "f1": 0.9152542372881356
+          },
+          "CWE-758": {
+            "n": 15,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-761": {
+            "n": 25,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-773": {
+            "n": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-78": {
+            "n": 31,
+            "precision": 0.84375,
+            "recall": 0.8709677419354839,
+            "f1": 0.8571428571428571
+          },
+          "CWE-789": {
+            "n": 25,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "unambiguous": {
+        "n": 414,
+        "classes": 29,
+        "accuracy": 0.961352657004831,
+        "top3_accuracy": 0.9951690821256038,
+        "macro_f1": 0.9392872435120061,
+        "weighted_f1": 0.9616803633168396,
+        "macro_precision": 0.9451895579987784,
+        "macro_recall": 0.9589162561576355,
+        "ece": 0.01703768115942015,
+        "log_loss": 0.08194191674338264,
+        "per_class": {
+          "CWE-121": {
+            "n": 24,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-122": {
+            "n": 25,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-123": {
+            "n": 9,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-124": {
+            "n": 14,
+            "precision": 0.8666666666666667,
+            "recall": 0.9285714285714286,
+            "f1": 0.896551724137931
+          },
+          "CWE-126": {
+            "n": 22,
+            "precision": 0.9565217391304348,
+            "recall": 1.0,
+            "f1": 0.9777777777777777
+          },
+          "CWE-127": {
+            "n": 20,
+            "precision": 0.9444444444444444,
+            "recall": 0.85,
+            "f1": 0.8947368421052632
+          },
+          "CWE-134": {
+            "n": 2,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8
+          },
+          "CWE-401": {
+            "n": 31,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-415": {
+            "n": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-416": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-426": {
+            "n": 10,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          "CWE-427": {
+            "n": 16,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-457": {
+            "n": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-467": {
+            "n": 1,
+            "precision": 0.25,
+            "recall": 1.0,
+            "f1": 0.4
+          },
+          "CWE-475": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-506": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-510": {
+            "n": 9,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-590": {
+            "n": 27,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-606": {
+            "n": 25,
+            "precision": 0.9259259259259259,
+            "recall": 1.0,
+            "f1": 0.9615384615384615
+          },
+          "CWE-617": {
+            "n": 4,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "CWE-665": {
+            "n": 9,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-666": {
+            "n": 9,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-680": {
+            "n": 22,
+            "precision": 0.9565217391304348,
+            "recall": 1.0,
+            "f1": 0.9777777777777777
+          },
+          "CWE-690": {
+            "n": 25,
+            "precision": 1.0,
+            "recall": 0.88,
+            "f1": 0.9361702127659575
+          },
+          "CWE-758": {
+            "n": 15,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-761": {
+            "n": 25,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-773": {
+            "n": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-78": {
+            "n": 30,
+            "precision": 0.84375,
+            "recall": 0.9,
+            "f1": 0.870967741935484
+          },
+          "CWE-789": {
+            "n": 23,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "unsloth_evaluate": {
+        "accuracy": 0.92,
+        "ece": 0.02732661718130109,
+        "loss": 0.18895607375750842,
+        "record_accuracy": 0.92
+      }
+    },
+    "paper_test_mips": {
+      "full": {
+        "n": 500,
+        "classes": 29,
+        "accuracy": 0.946,
+        "top3_accuracy": 0.998,
+        "macro_f1": 0.8939766172325453,
+        "weighted_f1": 0.9458263919832267,
+        "macro_precision": 0.9063586967991738,
+        "macro_recall": 0.9046898159460969,
+        "ece": 0.013739599999999973,
+        "log_loss": 0.12969123219435008,
+        "per_class": {
+          "CWE-121": {
+            "n": 33,
+            "precision": 0.9696969696969697,
+            "recall": 0.9696969696969697,
+            "f1": 0.9696969696969697
+          },
+          "CWE-122": {
+            "n": 32,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-123": {
+            "n": 17,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-124": {
+            "n": 29,
+            "precision": 0.9259259259259259,
+            "recall": 0.8620689655172413,
+            "f1": 0.8928571428571429
+          },
+          "CWE-126": {
+            "n": 31,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-127": {
+            "n": 31,
+            "precision": 0.8787878787878788,
+            "recall": 0.9354838709677419,
+            "f1": 0.90625
+          },
+          "CWE-134": {
+            "n": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-401": {
+            "n": 26,
+            "precision": 0.9615384615384616,
+            "recall": 0.9615384615384616,
+            "f1": 0.9615384615384616
+          },
+          "CWE-415": {
+            "n": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CWE-416": {
+            "n": 4,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "CWE-426": {
+            "n": 4,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666
+          },
+          "CWE-427": {
+            "n": 28,
+            "precision": 0.9655172413793104,
+            "recall": 1.0,
+            "f1": 0.9824561403508771
+          },
+          "CWE-457": {
+            "n": 9,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-467": {
+            "n": 4,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666
+          },
+          "CWE-475": {
+            "n": 5,
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1": 0.5714285714285715
+          },
+          "CWE-506": {
+            "n": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-510": {
+            "n": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-590": {
+            "n": 18,
+            "precision": 0.9,
+            "recall": 1.0,
+            "f1": 0.9473684210526316
+          },
+          "CWE-606": {
+            "n": 24,
+            "precision": 0.92,
+            "recall": 0.9583333333333334,
+            "f1": 0.9387755102040817
+          },
+          "CWE-617": {
+            "n": 10,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.888888888888889
+          },
+          "CWE-665": {
+            "n": 16,
+            "precision": 0.9375,
+            "recall": 0.9375,
+            "f1": 0.9375
+          },
+          "CWE-666": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-680": {
+            "n": 25,
+            "precision": 0.9259259259259259,
+            "recall": 1.0,
+            "f1": 0.9615384615384615
+          },
+          "CWE-690": {
+            "n": 36,
+            "precision": 0.9411764705882353,
+            "recall": 0.8888888888888888,
+            "f1": 0.9142857142857143
+          },
+          "CWE-758": {
+            "n": 22,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-761": {
+            "n": 22,
+            "precision": 1.0,
+            "recall": 0.9545454545454546,
+            "f1": 0.9767441860465117
+          },
+          "CWE-773": {
+            "n": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-78": {
+            "n": 26,
+            "precision": 0.9583333333333334,
+            "recall": 0.8846153846153846,
+            "f1": 0.9199999999999999
+          },
+          "CWE-789": {
+            "n": 30,
+            "precision": 1.0,
+            "recall": 0.9333333333333333,
+            "f1": 0.9655172413793104
+          }
+        }
+      },
+      "unambiguous": {
+        "n": 462,
+        "classes": 28,
+        "accuracy": 0.9653679653679653,
+        "top3_accuracy": 0.9978354978354979,
+        "macro_f1": 0.9515001258802431,
+        "weighted_f1": 0.9652410712463682,
+        "macro_precision": 0.9637271672343551,
+        "macro_recall": 0.9559664067816243,
+        "ece": 0.0068088744588743625,
+        "log_loss": 0.0976588435656189,
+        "per_class": {
+          "CWE-121": {
+            "n": 30,
+            "precision": 1.0,
+            "recall": 0.9666666666666667,
+            "f1": 0.983050847457627
+          },
+          "CWE-122": {
+            "n": 32,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-123": {
+            "n": 14,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-124": {
+            "n": 23,
+            "precision": 0.9565217391304348,
+            "recall": 0.9565217391304348,
+            "f1": 0.9565217391304348
+          },
+          "CWE-126": {
+            "n": 29,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-127": {
+            "n": 23,
+            "precision": 0.9565217391304348,
+            "recall": 0.9565217391304348,
+            "f1": 0.9565217391304348
+          },
+          "CWE-134": {
+            "n": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-401": {
+            "n": 23,
+            "precision": 1.0,
+            "recall": 0.9565217391304348,
+            "f1": 0.9777777777777777
+          },
+          "CWE-416": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-426": {
+            "n": 4,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666
+          },
+          "CWE-427": {
+            "n": 27,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-457": {
+            "n": 9,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-467": {
+            "n": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-475": {
+            "n": 5,
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1": 0.5714285714285715
+          },
+          "CWE-506": {
+            "n": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-510": {
+            "n": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-590": {
+            "n": 18,
+            "precision": 0.9,
+            "recall": 1.0,
+            "f1": 0.9473684210526316
+          },
+          "CWE-606": {
+            "n": 24,
+            "precision": 0.92,
+            "recall": 0.9583333333333334,
+            "f1": 0.9387755102040817
+          },
+          "CWE-617": {
+            "n": 10,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.888888888888889
+          },
+          "CWE-665": {
+            "n": 15,
+            "precision": 0.9375,
+            "recall": 1.0,
+            "f1": 0.967741935483871
+          },
+          "CWE-666": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-680": {
+            "n": 23,
+            "precision": 0.92,
+            "recall": 1.0,
+            "f1": 0.9583333333333334
+          },
+          "CWE-690": {
+            "n": 29,
+            "precision": 0.9354838709677419,
+            "recall": 1.0,
+            "f1": 0.9666666666666666
+          },
+          "CWE-758": {
+            "n": 22,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-761": {
+            "n": 22,
+            "precision": 1.0,
+            "recall": 0.9545454545454546,
+            "f1": 0.9767441860465117
+          },
+          "CWE-773": {
+            "n": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-78": {
+            "n": 26,
+            "precision": 0.9583333333333334,
+            "recall": 0.8846153846153846,
+            "f1": 0.9199999999999999
+          },
+          "CWE-789": {
+            "n": 30,
+            "precision": 1.0,
+            "recall": 0.9333333333333333,
+            "f1": 0.9655172413793104
+          }
+        }
+      },
+      "unsloth_evaluate": {
+        "accuracy": 0.946,
+        "ece": 0.020843845486640908,
+        "loss": 0.1301732270300272,
+        "record_accuracy": 0.946
+      }
+    },
+    "paper_test_x64": {
+      "full": {
+        "n": 500,
+        "classes": 28,
+        "accuracy": 0.94,
+        "top3_accuracy": 0.99,
+        "macro_f1": 0.8954999291173164,
+        "weighted_f1": 0.9417457622443361,
+        "macro_precision": 0.9118062042452656,
+        "macro_recall": 0.9145479190792143,
+        "ece": 0.024680800000000034,
+        "log_loss": 0.19866947567262078,
+        "per_class": {
+          "CWE-121": {
+            "n": 35,
+            "precision": 0.9714285714285714,
+            "recall": 0.9714285714285714,
+            "f1": 0.9714285714285714
+          },
+          "CWE-122": {
+            "n": 23,
+            "precision": 0.9583333333333334,
+            "recall": 1.0,
+            "f1": 0.9787234042553191
+          },
+          "CWE-123": {
+            "n": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-124": {
+            "n": 26,
+            "precision": 0.9230769230769231,
+            "recall": 0.9230769230769231,
+            "f1": 0.9230769230769231
+          },
+          "CWE-126": {
+            "n": 31,
+            "precision": 0.9393939393939394,
+            "recall": 1.0,
+            "f1": 0.96875
+          },
+          "CWE-127": {
+            "n": 29,
+            "precision": 0.9615384615384616,
+            "recall": 0.8620689655172413,
+            "f1": 0.9090909090909091
+          },
+          "CWE-134": {
+            "n": 1,
+            "precision": 0.2,
+            "recall": 1.0,
+            "f1": 0.33333333333333337
+          },
+          "CWE-401": {
+            "n": 30,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-415": {
+            "n": 7,
+            "precision": 1.0,
+            "recall": 0.8571428571428571,
+            "f1": 0.923076923076923
+          },
+          "CWE-416": {
+            "n": 8,
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1": 0.9411764705882353
+          },
+          "CWE-426": {
+            "n": 7,
+            "precision": 1.0,
+            "recall": 0.42857142857142855,
+            "f1": 0.6
+          },
+          "CWE-427": {
+            "n": 34,
+            "precision": 1.0,
+            "recall": 0.9705882352941176,
+            "f1": 0.9850746268656716
+          },
+          "CWE-457": {
+            "n": 7,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-467": {
+            "n": 2,
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1": 0.3333333333333333
+          },
+          "CWE-475": {
+            "n": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-510": {
+            "n": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-590": {
+            "n": 29,
+            "precision": 1.0,
+            "recall": 0.9655172413793104,
+            "f1": 0.9824561403508771
+          },
+          "CWE-606": {
+            "n": 39,
+            "precision": 0.9736842105263158,
+            "recall": 0.9487179487179487,
+            "f1": 0.9610389610389611
+          },
+          "CWE-617": {
+            "n": 10,
+            "precision": 1.0,
+            "recall": 0.6,
+            "f1": 0.7499999999999999
+          },
+          "CWE-665": {
+            "n": 9,
+            "precision": 1.0,
+            "recall": 0.8888888888888888,
+            "f1": 0.9411764705882353
+          },
+          "CWE-666": {
+            "n": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-680": {
+            "n": 24,
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1": 0.9411764705882353
+          },
+          "CWE-690": {
+            "n": 24,
+            "precision": 0.88,
+            "recall": 0.9166666666666666,
+            "f1": 0.8979591836734694
+          },
+          "CWE-758": {
+            "n": 17,
+            "precision": 0.8888888888888888,
+            "recall": 0.9411764705882353,
+            "f1": 0.9142857142857143
+          },
+          "CWE-761": {
+            "n": 35,
+            "precision": 1.0,
+            "recall": 0.9714285714285714,
+            "f1": 0.9855072463768115
+          },
+          "CWE-773": {
+            "n": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-78": {
+            "n": 29,
+            "precision": 0.8064516129032258,
+            "recall": 0.8620689655172413,
+            "f1": 0.8333333333333334
+          },
+          "CWE-789": {
+            "n": 24,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "unambiguous": {
+        "n": 410,
+        "classes": 28,
+        "accuracy": 0.9780487804878049,
+        "top3_accuracy": 0.9951219512195122,
+        "macro_f1": 0.9498650297305657,
+        "weighted_f1": 0.9792739784913084,
+        "macro_precision": 0.9449423629100763,
+        "macro_recall": 0.9749221863806833,
+        "ece": 0.012021707317073145,
+        "log_loss": 0.08667205551869031,
+        "per_class": {
+          "CWE-121": {
+            "n": 31,
+            "precision": 1.0,
+            "recall": 0.967741935483871,
+            "f1": 0.9836065573770492
+          },
+          "CWE-122": {
+            "n": 18,
+            "precision": 0.9473684210526315,
+            "recall": 1.0,
+            "f1": 0.972972972972973
+          },
+          "CWE-123": {
+            "n": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-124": {
+            "n": 19,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-126": {
+            "n": 29,
+            "precision": 0.9666666666666667,
+            "recall": 1.0,
+            "f1": 0.983050847457627
+          },
+          "CWE-127": {
+            "n": 19,
+            "precision": 1.0,
+            "recall": 0.9473684210526315,
+            "f1": 0.972972972972973
+          },
+          "CWE-134": {
+            "n": 1,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666
+          },
+          "CWE-401": {
+            "n": 20,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-415": {
+            "n": 6,
+            "precision": 1.0,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091
+          },
+          "CWE-416": {
+            "n": 8,
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1": 0.9411764705882353
+          },
+          "CWE-426": {
+            "n": 2,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-427": {
+            "n": 33,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-457": {
+            "n": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-467": {
+            "n": 1,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5
+          },
+          "CWE-475": {
+            "n": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-510": {
+            "n": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-590": {
+            "n": 27,
+            "precision": 1.0,
+            "recall": 0.9629629629629629,
+            "f1": 0.9811320754716981
+          },
+          "CWE-606": {
+            "n": 30,
+            "precision": 1.0,
+            "recall": 0.9666666666666667,
+            "f1": 0.983050847457627
+          },
+          "CWE-617": {
+            "n": 8,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "CWE-665": {
+            "n": 7,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-666": {
+            "n": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-680": {
+            "n": 20,
+            "precision": 0.9523809523809523,
+            "recall": 1.0,
+            "f1": 0.975609756097561
+          },
+          "CWE-690": {
+            "n": 14,
+            "precision": 0.9285714285714286,
+            "recall": 0.9285714285714286,
+            "f1": 0.9285714285714286
+          },
+          "CWE-758": {
+            "n": 17,
+            "precision": 0.9411764705882353,
+            "recall": 0.9411764705882353,
+            "f1": 0.9411764705882353
+          },
+          "CWE-761": {
+            "n": 34,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-773": {
+            "n": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-78": {
+            "n": 23,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-789": {
+            "n": 17,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "unsloth_evaluate": {
+        "accuracy": 0.94,
+        "ece": 0.029227050900459253,
+        "loss": 0.1994168824490189,
+        "record_accuracy": 0.94
+      }
+    },
+    "paper_test_x86": {
+      "full": {
+        "n": 500,
+        "classes": 29,
+        "accuracy": 0.924,
+        "top3_accuracy": 0.986,
+        "macro_f1": 0.9155154842160174,
+        "weighted_f1": 0.9230187693108263,
+        "macro_precision": 0.9302064022115054,
+        "macro_recall": 0.9084940676476205,
+        "ece": 0.03436500000000007,
+        "log_loss": 0.25922857796369564,
+        "per_class": {
+          "CWE-121": {
+            "n": 25,
+            "precision": 0.8620689655172413,
+            "recall": 1.0,
+            "f1": 0.9259259259259259
+          },
+          "CWE-122": {
+            "n": 22,
+            "precision": 0.95,
+            "recall": 0.8636363636363636,
+            "f1": 0.9047619047619048
+          },
+          "CWE-123": {
+            "n": 9,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-124": {
+            "n": 32,
+            "precision": 0.9310344827586207,
+            "recall": 0.84375,
+            "f1": 0.8852459016393444
+          },
+          "CWE-126": {
+            "n": 29,
+            "precision": 0.9666666666666667,
+            "recall": 1.0,
+            "f1": 0.983050847457627
+          },
+          "CWE-127": {
+            "n": 31,
+            "precision": 0.875,
+            "recall": 0.9032258064516129,
+            "f1": 0.8888888888888888
+          },
+          "CWE-134": {
+            "n": 5,
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8000000000000002
+          },
+          "CWE-401": {
+            "n": 30,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-415": {
+            "n": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-416": {
+            "n": 12,
+            "precision": 0.9230769230769231,
+            "recall": 1.0,
+            "f1": 0.9600000000000001
+          },
+          "CWE-426": {
+            "n": 4,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "CWE-427": {
+            "n": 20,
+            "precision": 0.9523809523809523,
+            "recall": 1.0,
+            "f1": 0.975609756097561
+          },
+          "CWE-457": {
+            "n": 17,
+            "precision": 1.0,
+            "recall": 0.8235294117647058,
+            "f1": 0.9032258064516129
+          },
+          "CWE-467": {
+            "n": 4,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5
+          },
+          "CWE-475": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-506": {
+            "n": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-510": {
+            "n": 7,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-590": {
+            "n": 35,
+            "precision": 0.9705882352941176,
+            "recall": 0.9428571428571428,
+            "f1": 0.9565217391304348
+          },
+          "CWE-606": {
+            "n": 21,
+            "precision": 0.9473684210526315,
+            "recall": 0.8571428571428571,
+            "f1": 0.9
+          },
+          "CWE-617": {
+            "n": 9,
+            "precision": 1.0,
+            "recall": 0.5555555555555556,
+            "f1": 0.7142857142857143
+          },
+          "CWE-665": {
+            "n": 14,
+            "precision": 0.9230769230769231,
+            "recall": 0.8571428571428571,
+            "f1": 0.888888888888889
+          },
+          "CWE-666": {
+            "n": 9,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-680": {
+            "n": 31,
+            "precision": 0.8823529411764706,
+            "recall": 0.967741935483871,
+            "f1": 0.923076923076923
+          },
+          "CWE-690": {
+            "n": 28,
+            "precision": 0.8064516129032258,
+            "recall": 0.8928571428571429,
+            "f1": 0.8474576271186439
+          },
+          "CWE-758": {
+            "n": 20,
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1": 0.9
+          },
+          "CWE-761": {
+            "n": 27,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-773": {
+            "n": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-78": {
+            "n": 27,
+            "precision": 0.8275862068965517,
+            "recall": 0.8888888888888888,
+            "f1": 0.8571428571428572
+          },
+          "CWE-789": {
+            "n": 23,
+            "precision": 0.9583333333333334,
+            "recall": 1.0,
+            "f1": 0.9787234042553191
+          }
+        }
+      },
+      "unambiguous": {
+        "n": 407,
+        "classes": 29,
+        "accuracy": 0.972972972972973,
+        "top3_accuracy": 0.9901719901719902,
+        "macro_f1": 0.9660928326805319,
+        "weighted_f1": 0.9734596754257437,
+        "macro_precision": 0.9614548786212954,
+        "macro_recall": 0.9788068900898516,
+        "ece": 0.02391425061425066,
+        "log_loss": 0.12504821637849634,
+        "per_class": {
+          "CWE-121": {
+            "n": 17,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-122": {
+            "n": 18,
+            "precision": 0.9444444444444444,
+            "recall": 0.9444444444444444,
+            "f1": 0.9444444444444444
+          },
+          "CWE-123": {
+            "n": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-124": {
+            "n": 18,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-126": {
+            "n": 26,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-127": {
+            "n": 22,
+            "precision": 0.9565217391304348,
+            "recall": 1.0,
+            "f1": 0.9777777777777777
+          },
+          "CWE-134": {
+            "n": 4,
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.888888888888889
+          },
+          "CWE-401": {
+            "n": 27,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-415": {
+            "n": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-416": {
+            "n": 10,
+            "precision": 0.9090909090909091,
+            "recall": 1.0,
+            "f1": 0.9523809523809523
+          },
+          "CWE-426": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-427": {
+            "n": 20,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-457": {
+            "n": 13,
+            "precision": 1.0,
+            "recall": 0.7692307692307693,
+            "f1": 0.8695652173913044
+          },
+          "CWE-467": {
+            "n": 2,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666
+          },
+          "CWE-475": {
+            "n": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-506": {
+            "n": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-510": {
+            "n": 7,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-590": {
+            "n": 34,
+            "precision": 1.0,
+            "recall": 0.9705882352941176,
+            "f1": 0.9850746268656716
+          },
+          "CWE-606": {
+            "n": 20,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526316
+          },
+          "CWE-617": {
+            "n": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-665": {
+            "n": 10,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-666": {
+            "n": 9,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-680": {
+            "n": 23,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-690": {
+            "n": 22,
+            "precision": 0.9130434782608695,
+            "recall": 0.9545454545454546,
+            "f1": 0.9333333333333332
+          },
+          "CWE-758": {
+            "n": 16,
+            "precision": 1.0,
+            "recall": 0.9375,
+            "f1": 0.967741935483871
+          },
+          "CWE-761": {
+            "n": 25,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-773": {
+            "n": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CWE-78": {
+            "n": 22,
+            "precision": 0.9090909090909091,
+            "recall": 0.9090909090909091,
+            "f1": 0.9090909090909091
+          },
+          "CWE-789": {
+            "n": 19,
+            "precision": 0.95,
+            "recall": 1.0,
+            "f1": 0.9743589743589743
+          }
+        }
+      },
+      "unsloth_evaluate": {
+        "accuracy": 0.924,
+        "ece": 0.03734925946593288,
+        "loss": 0.2596188136752899,
+        "record_accuracy": 0.924
+      }
+    }
+  },
+  "total_seconds": 3879.9232454299927
+}

@@ -1,0 +1,19 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Raw dataset (download: see notes/writeup_notes.md); the paper's result files are kept
+data/debinvul/DeBinVul.zip
+data/debinvul/QA4BinVul.csv
+# Converted datasets: regenerate with scripts/prepare_dataset.py and scripts/prepare_cwe.py
+data/processed/
+data/processed_cwe/
+
+# Model weights and checkpoints (large); metrics and per-row predictions are kept
+runs/**/adapters/
+runs/**/merged/
+runs/**/checkpoints/
+runs/local_check/
+runs/cwe_local_check/

@@ -1,0 +1,25 @@
+[groups] {'unseen': 66, 'seen': 122, 'other': 12}
+/Users/george/Documents/binary-decision-model/.venv/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+[unsloth_zoo.mlx.inference|WARNING]mlx_vlm.models.gemma4.language.Gemma4TextModel._make_masks differs from the version the MLX fusions were written against; the native method stays in use
+Unsloth: Loading /var/folders/_g/95d_3phd6b5c1gwlp5j1d2dc0000gn/T/tmp4v65t1zb via mlx-vlm (VLM)...
+Unsloth: Loading a text model through mlx-vlm; keeping the model on the mlx-vlm path and returning its tokenizer.
+[control] paper_test_x86 acc=0.900 f1=0.921 (full run: 0.895 / 0.917)  237s
+[table2] scored 200 in 193s
+
+model        group      n    acc     f1 acc_yes acc_no
+Ours (0.8B)  all      200  0.900  0.925   0.885  0.934
+Llama 3      all      200  0.910  0.935   0.928  0.869
+Mistral      all      200  0.885  0.914   0.878  0.902
+CodeGen2     all      174  0.914  0.935   0.939  0.864
+StarCoder2   all      200  0.890  0.919   0.892  0.885
+Ours (0.8B)  unseen    66  0.894  0.918   0.867  0.952
+Llama 3      unseen    66  0.955  0.966   0.956  0.952
+Mistral      unseen    66  0.924  0.941   0.889  1.000
+CodeGen2     unseen    58  0.948  0.959   0.946  0.952
+StarCoder2   unseen    66  0.955  0.966   0.933  1.000
+Ours (0.8B)  seen     122  0.893  0.921   0.884  0.917
+Llama 3      seen     122  0.877  0.912   0.907  0.806
+Mistral      seen     122  0.869  0.905   0.884  0.833
+CodeGen2     seen     105  0.905  0.930   0.943  0.829
+StarCoder2   seen     122  0.869  0.905   0.884  0.833

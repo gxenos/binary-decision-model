@@ -1,0 +1,41 @@
+Fetching 16 files:   0%|          | 0/16 [00:00<?, ?it/s]Fetching 16 files: 100%|██████████| 16/16 [00:00<00:00, 2105.77it/s]
+Unsloth: Loading /var/folders/_g/95d_3phd6b5c1gwlp5j1d2dc0000gn/T/tmpasu9w1g7 via mlx-vlm (VLM)...
+Unsloth: Loading a text model through mlx-vlm; keeping the model on the mlx-vlm path and returning its tokenizer.
+Unsloth: LoRA applied — 10,223,616 trainable params (1.18% of 863,209,536 total)
+[build] train: {'total': 24, 'skipped': 0, 'reason': None, 'truncated': 0}
+Unsloth: 1 of 24 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] val: {'total': 24, 'skipped': 0, 'reason': None, 'truncated': 1}
+[build] test: {'total': 24, 'skipped': 0, 'reason': None, 'truncated': 0}
+[build] paper_test_all: {'total': 24, 'skipped': 0, 'reason': None, 'truncated': 0}
+[build] paper_test_arm: {'total': 24, 'skipped': 0, 'reason': None, 'truncated': 0}
+Unsloth: 1 of 24 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] paper_test_mips: {'total': 24, 'skipped': 0, 'reason': None, 'truncated': 1}
+[build] paper_test_x64: {'total': 24, 'skipped': 0, 'reason': None, 'truncated': 0}
+Unsloth: 1 of 24 training inputs are longer than max_seq_length = 2048, so the end of their state is cut. Raise max_seq_length to train on all of it.
+[build] paper_test_x86: {'total': 24, 'skipped': 0, 'reason': None, 'truncated': 1}
+[before]
+[unsloth_zoo.mlx.inference|WARNING]mlx_vlm.models.gemma4.language.Gemma4TextModel._make_masks differs from the version the MLX fusions were written against; the native method stays in use
+  [before] test             full acc=0.625 f1=0.000 auc=0.43703703703703706 | unambiguous acc=0.737 f1=0.000  (8s)
+  [before] paper_test_all   full acc=0.292 f1=0.000 auc=0.6512605042016807 | unambiguous acc=0.273 f1=0.000  (8s)
+  [before] paper_test_arm   full acc=0.500 f1=0.000 auc=0.7118055555555556 | unambiguous acc=0.478 f1=0.000  (8s)
+  [before] paper_test_mips  full acc=0.333 f1=0.000 auc=0.58203125 | unambiguous acc=0.318 f1=0.000  (8s)
+  [before] paper_test_x64   full acc=0.292 f1=0.000 auc=0.6680672268907563 | unambiguous acc=0.333 f1=0.000  (7s)
+  [before] paper_test_x86   full acc=0.292 f1=0.000 auc=0.5378151260504201 | unambiguous acc=0.273 f1=0.000  (9s)
+Unsloth: Rebound gated_delta_update in mlx_vlm.models.qwen3_5.language, mlx_vlm.models.qwen3_5.speculative_verifier.
+Unsloth: Patched mlx-vlm GatedDeltaNet with memory-efficient custom VJP.
+Unsloth: Rebound gated_delta_update in mlx_vlm.models.glm5_next.language, mlx_vlm.models.kimi_k3.language.
+Unsloth: Patched shared mlx-vlm GatedDeltaNet with custom VJP.
+Unsloth: Patched GatedDeltaNet with memory-efficient custom VJP.
+Unsloth: Rebound gated_delta_update in mlx_lm.models.qwen3_5, mlx_lm.models.qwen3_next.
+Unsloth: Fixed Qwen3.5 attention for training (cache=None).
+Unsloth: Disabled fused MRoPE kernel on 6 modules for training (no VJP).
+[train] done in 0.3 min
+[calibrate] {'accuracy': 0.625, 'ece': 0.500822717944781, 'loss': 1.201502195559442, 'record_accuracy': 0.625, 'fitted_types': [2]}
+[after]
+  [after] test             full acc=0.625 f1=0.000 auc=0.5222222222222223 | unambiguous acc=0.737 f1=0.000  (44s)
+  [after] paper_test_all   full acc=0.292 f1=0.000 auc=0.6302521008403361 | unambiguous acc=0.273 f1=0.000  (42s)
+  [after] paper_test_arm   full acc=0.500 f1=0.000 auc=0.6805555555555556 | unambiguous acc=0.478 f1=0.000  (36s)
+  [after] paper_test_mips  full acc=0.333 f1=0.000 auc=0.453125 | unambiguous acc=0.318 f1=0.000  (42s)
+  [after] paper_test_x64   full acc=0.292 f1=0.000 auc=0.6428571428571429 | unambiguous acc=0.333 f1=0.000  (57s)
+  [after] paper_test_x86   full acc=0.292 f1=0.000 auc=0.5126050420168067 | unambiguous acc=0.273 f1=0.000  (33s)
+[done] 11.5 min total -> runs/local_check

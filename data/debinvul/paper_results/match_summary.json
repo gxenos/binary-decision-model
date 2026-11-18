@@ -1,0 +1,430 @@
+{
+ "result_3Archs_100k_codellama_200_samples_arm_description.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Identification": 58,
+   "Description": 56,
+   "Function name": 53,
+   "Classification": 33
+  }
+ },
+ "result_3Archs_100k_codellama_200_samples_arm_functionname_modified.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Identification": 57,
+   "Description": 55,
+   "Function name": 54,
+   "Classification": 34
+  }
+ },
+ "result_3Archs_100k_codellama_200_samples_arm_identification.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Identification": 57,
+   "Description": 55,
+   "Function name": 54,
+   "Classification": 34
+  }
+ },
+ "result_3Archs_100k_codellama_200_samples_x64_description.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Description": 63,
+   "Classification": 31,
+   "Identification": 49,
+   "Function name": 57
+  }
+ },
+ "result_3Archs_100k_codellama_200_samples_x64_functionname_modified.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Description": 61,
+   "Classification": 32,
+   "Identification": 49,
+   "Function name": 58
+  }
+ },
+ "result_3Archs_100k_codellama_200_samples_x64_identification.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Description": 61,
+   "Classification": 32,
+   "Identification": 49,
+   "Function name": 58
+  }
+ },
+ "result_3Archs_100k_codellama_200_samples_x64_identification_v2.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Description": 61,
+   "Classification": 32,
+   "Identification": 49,
+   "Function name": 58
+  }
+ },
+ "result_3Archs_100k_codellama_500_samples_x64_classification.json": {
+  "n": 500,
+  "matched": 500,
+  "multi": 1,
+  "tasks": {
+   "Description": 129,
+   "Classification": 128,
+   "Function name": 130,
+   "Identification": 114
+  }
+ },
+ "result_X86_50k_LLAMA3_200_samples_x86_identification.json": {
+  "n": 200,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_X86_50k_MISTRAL_200_samples_x86_description.json": {
+  "n": 200,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_X86_50k_MISTRAL_200_samples_x86_functionname_modified.json": {
+  "n": 200,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_X86_50k_MISTRAL_200_samples_x86_identification.json": {
+  "n": 200,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_X86_50k_MISTRAL_500_samples_x86_classification.json": {
+  "n": 500,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_X86_50k_codegen2_200_samples_x86_description_mod.json": {
+  "n": 200,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_X86_50k_codegen2_200_samples_x86_functionname_mod.json": {
+  "n": 200,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_X86_50k_codegen2_200_samples_x86_identification_modified.json": {
+  "n": 174,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_X86_50k_codegen2_500_samples_x86_classification_modified.json": {
+  "n": 500,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_X86_50k_llama3_200_samples_x86_description.json": {
+  "n": 200,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_X86_50k_llama3_200_samples_x86_functionname_modified.json": {
+  "n": 200,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_X86_50k_llama3_500_samples_x86_classification.json": {
+  "n": 500,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_X86_50k_starcoder2_v3_200_samples_x86_description_modified.json": {
+  "n": 200,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_X86_50k_starcoder2_v3_200_samples_x86_functionname_modified_2.json": {
+  "n": 200,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_X86_50k_starcoder2_v3_200_samples_x86_identification.json": {
+  "n": 200,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_X86_50k_starcoder2_v3_200_samples_x86_identification_2_modified.json": {
+  "n": 200,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_X86_50k_starcoder2_v3_500_samples_x86_classification_modified.json": {
+  "n": 500,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_allArchs_codellama_200_samples_ARM_descriptions.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Description": 59,
+   "Identification": 51,
+   "Function name": 59,
+   "Classification": 31
+  }
+ },
+ "result_allArchs_codellama_200_samples_ARM_functionname_modified.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Description": 57,
+   "Identification": 50,
+   "Function name": 59,
+   "Classification": 34
+  }
+ },
+ "result_allArchs_codellama_200_samples_ARM_identification.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Description": 57,
+   "Identification": 50,
+   "Function name": 59,
+   "Classification": 34
+  }
+ },
+ "result_allArchs_codellama_200_samples_all_descriptions.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Identification": 49,
+   "Function name": 53,
+   "Description": 65,
+   "Classification": 33
+  }
+ },
+ "result_allArchs_codellama_200_samples_all_functionname_modified.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Identification": 49,
+   "Function name": 53,
+   "Description": 63,
+   "Classification": 35
+  }
+ },
+ "result_allArchs_codellama_200_samples_all_identification.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Identification": 49,
+   "Function name": 53,
+   "Description": 63,
+   "Classification": 35
+  }
+ },
+ "result_allArchs_codellama_200_samples_mips_descriptions.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Identification": 50,
+   "Function name": 48,
+   "Description": 64,
+   "Classification": 38
+  }
+ },
+ "result_allArchs_codellama_200_samples_mips_functionname_modified.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Identification": 50,
+   "Function name": 48,
+   "Description": 63,
+   "Classification": 39
+  }
+ },
+ "result_allArchs_codellama_200_samples_mips_identification.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Identification": 50,
+   "Function name": 48,
+   "Description": 63,
+   "Classification": 39
+  }
+ },
+ "result_allArchs_codellama_200_samples_x64_descriptions.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Description": 63,
+   "Classification": 31,
+   "Identification": 49,
+   "Function name": 57
+  }
+ },
+ "result_allArchs_codellama_200_samples_x64_functionname_modified.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Description": 61,
+   "Classification": 32,
+   "Identification": 49,
+   "Function name": 58
+  }
+ },
+ "result_allArchs_codellama_200_samples_x64_identification.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Description": 61,
+   "Classification": 32,
+   "Identification": 49,
+   "Function name": 58
+  }
+ },
+ "result_allArchs_codellama_200_samples_x86_descriptions.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Identification": 53,
+   "Classification": 31,
+   "Description": 55,
+   "Function name": 61
+  }
+ },
+ "result_allArchs_codellama_200_samples_x86_functionname_modified.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Identification": 54,
+   "Classification": 33,
+   "Description": 53,
+   "Function name": 60
+  }
+ },
+ "result_allArchs_codellama_200_samples_x86_identification.json": {
+  "n": 200,
+  "matched": 200,
+  "multi": 0,
+  "tasks": {
+   "Identification": 54,
+   "Classification": 33,
+   "Description": 53,
+   "Function name": 60
+  }
+ },
+ "result_allArchs_codellama_500_samples_all_classification.json": {
+  "n": 500,
+  "matched": 500,
+  "multi": 0,
+  "tasks": {
+   "Description": 141,
+   "Identification": 101,
+   "Classification": 138,
+   "Function name": 120
+  }
+ },
+ "result_allArchs_codellama_500_samples_arm_classification.json": {
+  "n": 500,
+  "matched": 500,
+  "multi": 0,
+  "tasks": {
+   "Identification": 121,
+   "Description": 138,
+   "Classification": 113,
+   "Function name": 128
+  }
+ },
+ "result_allArchs_codellama_500_samples_mips_classification.json": {
+  "n": 500,
+  "matched": 500,
+  "multi": 0,
+  "tasks": {
+   "Description": 131,
+   "Identification": 113,
+   "Classification": 129,
+   "Function name": 127
+  }
+ },
+ "result_allArchs_codellama_500_samples_x64_classification.json": {
+  "n": 500,
+  "matched": 500,
+  "multi": 1,
+  "tasks": {
+   "Description": 129,
+   "Classification": 128,
+   "Function name": 130,
+   "Identification": 114
+  }
+ },
+ "result_allArchs_codellama_500_samples_x86_classification.json": {
+  "n": 500,
+  "matched": 500,
+  "multi": 0,
+  "tasks": {
+   "Identification": 114,
+   "Classification": 136,
+   "Description": 126,
+   "Function name": 124
+  }
+ },
+ "result_singlearchx86_codellama_200_samples_x86_description.json": {
+  "n": 200,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_singlearchx86_codellama_200_samples_x86_functionname_modified.json": {
+  "n": 200,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ },
+ "result_singlearchx86_codellama_500_samples_x86_classification.json": {
+  "n": 500,
+  "matched": 0,
+  "multi": 0,
+  "tasks": {}
+ }
+}

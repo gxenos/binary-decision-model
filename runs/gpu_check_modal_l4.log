@@ -1,0 +1,6 @@
+✓ Initialized. View run at 
+https://modal.com/apps/gxenos/main/ap-dEgvrMYprzDN387SqOIAhd
+Stopping app - uncaught exception raised locally: InvalidError('Please add a payment method to use L4 GPU functions.').
+╭─ Error ──────────────────────────────────────────────────────────────────────╮
+│ Please add a payment method to use L4 GPU functions.                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
