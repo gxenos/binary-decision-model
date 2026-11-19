@@ -14,6 +14,16 @@ Each model is compared with the paper's 7–8B generative models on the paper's 
 
 **Full write-up:** [WRITEUP.md](WRITEUP.md). Working notes: [notes/writeup_notes.md](notes/writeup_notes.md).
 
+**Model weights** (private Hugging Face repos; each has a model card with usage):
+
+| Model | Hugging Face repo |
+|---|---|
+| Vulnerability detection (yes/no) | [gxenos/qwen3.5-0.8b-debinvul-vuln](https://huggingface.co/gxenos/qwen3.5-0.8b-debinvul-vuln) |
+| CWE classification | [gxenos/qwen3.5-0.8b-debinvul-cwe](https://huggingface.co/gxenos/qwen3.5-0.8b-debinvul-cwe) |
+
+Each repo holds the merged 16-bit model at its root and the LoRA adapter with the decision head in
+`adapter/`.
+
 ## Layout
 
 | Path | Contents |
@@ -26,5 +36,5 @@ Each model is compared with the paper's 7–8B generative models on the paper's 
 | `data/debinvul/paper_results/` | The paper's released per-sample results |
 | `runs/modal/<run>/` | Metrics (`results.json`), per-row predictions, training logs |
 
-The raw dataset, the converted data and the model weights are not committed. [WRITEUP.md §7](WRITEUP.md#7-reproducing)
+The raw dataset, the converted data and the model weights are not committed (the weights are on Hugging Face, linked above). [WRITEUP.md §7](WRITEUP.md#7-reproducing)
 explains how to rebuild them.
